@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "futurelab": {
+    "Futurelronab": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -61,10 +61,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "futurelab:build:production"
+              "buildTarget": "Futurelronab:build:production"
             },
             "development": {
-              "buildTarget": "futurelab:build:development"
+              "buildTarget": "Futurelronab:build:development"
             }
           },
           "defaultConfiguration": "development"
