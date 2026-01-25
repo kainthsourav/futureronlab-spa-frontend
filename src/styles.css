@@ -1,1 +1,214 @@
-/* You can add global styles to this file, and also import other style files */
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+/* Global styles */
+body {
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+    color: #e2e8f0;
+    min-height: 100vh;
+}
+
+/* Sticky footer styles */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+footer {
+    background-color: #0f172a;
+    color: #e2e8f0;
+    text-align: center;
+    padding: 1rem;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    border-top: 1px solid #334155;
+}
+
+footer a {
+    color: #00d4ff;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #06b6d4;
+    text-decoration: underline;
+}
+
+/* Button styles */
+.btn-primary {
+    background: linear-gradient(135deg, #00d4ff 0%, #06b6d4 100%);
+    border: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 212, 255, 0.3);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 212, 255, 0.4);
+}
+
+.btn-outline-primary {
+    border-color: #00d4ff;
+    color: #00d4ff;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+    background-color: #00d4ff;
+    color: #0f172a;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 212, 255, 0.3);
+}
+
+/* Card hover effects */
+.card.hover-lift {
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.card.hover-lift:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 212, 255, 0.2);
+    border-color: rgba(0, 212, 255, 0.3);
+}
+
+/* Service icons */
+.service-icon {
+    transition: transform 0.3s ease;
+}
+
+.card:hover .service-icon {
+    transform: scale(1.1);
+}
+
+/* Feature cards */
+.feature-card {
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 212, 255, 0.2);
+    border-color: rgba(0, 212, 255, 0.3);
+}
+
+/* About section */
+.about-image {
+    margin-bottom: 2rem;
+}
+
+.stat-card {
+    transition: transform 0.3s ease;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.stat-card:hover {
+    transform: scale(1.05);
+    border-color: rgba(0, 212, 255, 0.3);
+}
+
+/* Navbar */
+.navbar-dark {
+    background: rgba(15, 23, 42, 0.95) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #334155;
+}
+
+.navbar-nav .nav-link.active {
+    font-weight: bold;
+    color: #00d4ff !important;
+    position: relative;
+}
+
+.navbar-nav .nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 30px;
+    height: 2px;
+    background: linear-gradient(90deg, #00d4ff 0%, #06b6d4 100%);
+}
+
+/* Hero section */
+.hero-section {
+    background: linear-gradient(135deg, rgba(0, 212, 255, 0.1) 0%, rgba(6, 182, 212, 0.1) 100%);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 212, 255, 0.2);
+    color: #e2e8f0;
+}
+
+.hero-section .text-muted {
+    color: #94a3b8 !important;
+}
+
+/* Sections */
+.bg-light {
+    background: rgba(255, 255, 255, 0.05) !important;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Form enhancements */
+.form-control {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #e2e8f0;
+}
+
+.form-control:focus {
+    border-color: #00d4ff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 212, 255, 0.25);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.form-control::placeholder {
+    color: #64748b;
+}
+
+/* Text colors */
+.text-primary {
+    color: #00d4ff !important;
+}
+
+.text-success {
+    color: #06b6d4 !important;
+}
+
+.text-info {
+    color: #0891b2 !important;
+}
+
+.text-muted {
+    color: #94a3b8 !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-section .display-4 {
+        font-size: 2.5rem;
+    }
+
+    .service-icon .display-4 {
+        font-size: 3rem;
+    }
+}
