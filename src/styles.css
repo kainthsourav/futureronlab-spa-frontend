@@ -202,13 +202,52 @@ footer a:hover {
     color: #94a3b8 !important;
 }
 
+/* Service Cards Enhanced */
+.service-card {
+    transition: all 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 212, 255, 0.15);
+}
+
+/* Stats Section */
+.stats-section {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+/* Why Choose Us */
+.why-choose-us .display-6 {
+    font-size: 2rem;
+}
+
+/* Hero Description */
+.hero-description {
+    font-size: 1.1rem;
+    color: #94a3b8 !important;
+}
+
+/* Service Icon Animation */
+.service-icon {
+    transition: all 0.3s ease;
+}
+
+.service-card:hover .service-icon {
+    transform: scale(1.1) rotate(-5deg);
+}
+
 /* Responsive adjustments */
 @media (max-width: 768px) {
-    .hero-section .display-4 {
-        font-size: 2.5rem;
+    .hero-section .display-3 {
+        font-size: 2.2rem;
+    }
+
+    .display-5 {
+        font-size: 1.8rem;
     }
 
     .service-icon .display-4 {
-        font-size: 3rem;
+        font-size: 2.5rem;
     }
 }

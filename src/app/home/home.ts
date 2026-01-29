@@ -6,47 +6,106 @@ import { RouterLink } from '@angular/router';
   standalone: true,
   imports: [RouterLink],
   template: `
+    <!-- Hero Section -->
     <section class="hero-section text-center py-5 bg-light">
       <div class="container">
         <div class="row align-items-center">
           <div class="col-lg-8 mx-auto">
-            <h1 class="display-4 fw-bold text-primary mb-4">Welcome to FutureRon Labs</h1>
-            <p class="lead text-muted mb-4">Innovative tech solutions for the future.</p>
-            <p class="mb-4">
-              We pioneer cutting-edge technologies, from AI-driven security to scalable cloud architectures.
-              Transforming ideas into reality with precision engineering and forward-thinking design.
+            <h1 class="display-3 fw-bold text-primary mb-4">FutureRon Labs</h1>
+            <p class="lead text-muted mb-4">We help you identify and solve the challenges that stand in the way of your growth and progress.</p>
+            <p class="mb-4 hero-description">
+              Pioneering cutting-edge technologies in AI, cloud computing, and emerging solutions.
+              Our research-driven approach delivers transformative business outcomes.
             </p>
             <div class="d-flex justify-content-center gap-3 flex-wrap">
-              <a routerLink="/services" class="btn btn-primary btn-lg px-4 py-2">Explore Services</a>
-              <a routerLink="/contact" class="btn btn-outline-primary btn-lg px-4 py-2">Get in Touch</a>
+              <a routerLink="/services" class="btn btn-primary btn-lg px-5 py-2">Explore Services</a>
+              <a routerLink="/contact" class="btn btn-outline-primary btn-lg px-5 py-2">Get in Touch</a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="features-section py-5">
+    <!-- Statistics Section -->
+    <section class="stats-section py-5">
       <div class="container">
         <div class="row text-center">
-          <div class="col-md-4 mb-4">
-            <div class="feature-card h-100 p-4 bg-white rounded shadow-sm">
-              <i class="bi bi-robot display-4 text-primary mb-3"></i>
-              <h5 class="fw-bold">AI & Innovation</h5>
-              <p class="text-muted">Leveraging artificial intelligence for smarter solutions.</p>
-            </div>
+          <div class="col-md-3 col-sm-6 mb-4">
+            <h3 class="display-5 fw-bold text-primary mb-2">15+</h3>
+            <p class="text-muted">Research Projects</p>
           </div>
-          <div class="col-md-4 mb-4">
-            <div class="feature-card h-100 p-4 bg-white rounded shadow-sm">
-              <i class="bi bi-cloud-arrow-up display-4 text-success mb-3"></i>
-              <h5 class="fw-bold">Cloud Excellence</h5>
-              <p class="text-muted">Scalable cloud architectures for modern enterprises.</p>
-            </div>
+          <div class="col-md-3 col-sm-6 mb-4">
+            <h3 class="display-5 fw-bold text-success mb-2">25+</h3>
+            <p class="text-muted">Patents Filed</p>
           </div>
-          <div class="col-md-4 mb-4">
-            <div class="feature-card h-100 p-4 bg-white rounded shadow-sm">
-              <i class="bi bi-gear display-4 text-info mb-3"></i>
-              <h5 class="fw-bold">Precision Engineering</h5>
-              <p class="text-muted">Meticulously crafted solutions with cutting-edge technology.</p>
+          <div class="col-md-3 col-sm-6 mb-4">
+            <h3 class="display-5 fw-bold text-info mb-2">100+</h3>
+            <p class="text-muted">Enterprise Clients</p>
+          </div>
+          <div class="col-md-3 col-sm-6 mb-4">
+            <h3 class="display-5 fw-bold text-warning mb-2">500+</h3>
+            <p class="text-muted">Experts & Specialists</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose-us py-5 bg-light">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-4 mb-lg-0">
+            <h2 class="display-5 fw-bold text-primary mb-4">Why Choose FutureRon Labs</h2>
+            <ul class="list-unstyled">
+              <li class="mb-4">
+                <div class="d-flex">
+                  <div class="me-3">
+                    <i class="bi bi-check-circle-fill text-success display-6"></i>
+                  </div>
+                  <div>
+                    <h6 class="fw-bold mb-2">Research-Driven Approach</h6>
+                    <p class="text-muted">Our strategies are grounded in rigorous research and industry best practices.</p>
+                  </div>
+                </div>
+              </li>
+              <li class="mb-4">
+                <div class="d-flex">
+                  <div class="me-3">
+                    <i class="bi bi-check-circle-fill text-success display-6"></i>
+                  </div>
+                  <div>
+                    <h6 class="fw-bold mb-2">Expert Team</h6>
+                    <p class="text-muted">500+ specialized professionals with deep industry expertise.</p>
+                  </div>
+                </div>
+              </li>
+              <li class="mb-4">
+                <div class="d-flex">
+                  <div class="me-3">
+                    <i class="bi bi-check-circle-fill text-success display-6"></i>
+                  </div>
+                  <div>
+                    <h6 class="fw-bold mb-2">Proven Track Record</h6>
+                    <p class="text-muted">100+ enterprise clients trust us for transformational outcomes.</p>
+                  </div>
+                </div>
+              </li>
+              <li class="mb-4">
+                <div class="d-flex">
+                  <div class="me-3">
+                    <i class="bi bi-check-circle-fill text-success display-6"></i>
+                  </div>
+                  <div>
+                    <h6 class="fw-bold mb-2">Innovation Focus</h6>
+                    <p class="text-muted">25+ patents showcasing commitment to cutting-edge development.</p>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-6">
+            <div class="why-choose-image text-center">
+              <i class="bi bi-star-fill display-1 text-primary opacity-25"></i>
             </div>
           </div>
         </div>
