@@ -1,24 +1,18 @@
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
-  <div class="container-fluid">
-    <a class="navbar-brand fw-bold" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">FutureRon Labs</a>
-    <button
-      class="navbar-toggler"
-      type="button"
-      data-bs-toggle="collapse"
-      data-bs-target="#navbarNav"
-      aria-controls="navbarNav"
-      aria-expanded="false"
-      aria-label="Toggle navigation"
-    >
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarNav">
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Home</a></li>
-        <li class="nav-item"><a class="nav-link" routerLink="/services" routerLinkActive="active">Services</a></li>
-        <li class="nav-item"><a class="nav-link" routerLink="/about" routerLinkActive="active">About</a></li>
-        <li class="nav-item"><a class="nav-link" routerLink="/contact" routerLinkActive="active">Contact</a></li>
-      </ul>
+<nav style="background: #0a1628; border-bottom: 1px solid rgba(0, 212, 255, 0.1); padding: 1rem 2rem; position: sticky; top: 0; z-index: 1000;">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1400px; margin: 0 auto;">
+    <!-- Logo -->
+    <div style="display: flex; align-items: center; gap: 0.7rem;">
+      <i class="bi bi-rocket-takeoff" style="color: #00d4ff; font-size: 1.3rem; font-weight: 700;"></i>
+      <a routerLink="/" style="font-size: 1.2rem; font-weight: 700; color: white; text-decoration: none;">Futuron Labs</a>
     </div>
+
+    <!-- Navigation Links -->
+    <ul style="display: flex; gap: 2.5rem; list-style: none; margin: 0; padding: 0; align-items: center;">
+      <li><a routerLink="/services" style="color: #b0b5c0; font-weight: 500; text-decoration: none; transition: color 0.3s ease; font-size: 0.95rem;">Services</a></li>
+      <li><a href="#" style="color: #b0b5c0; font-weight: 500; text-decoration: none; transition: color 0.3s ease; font-size: 0.95rem;">Why Us</a></li>
+      <li><a href="#" style="color: #b0b5c0; font-weight: 500; text-decoration: none; transition: color 0.3s ease; font-size: 0.95rem;">Experience</a></li>
+      <li><a routerLink="/about" style="color: #b0b5c0; font-weight: 500; text-decoration: none; transition: color 0.3s ease; font-size: 0.95rem;">About</a></li>
+      <li><a routerLink="/contact" style="background: #00d4ff; color: #0a1628; padding: 0.6rem 1.8rem; border-radius: 50px; font-weight: 700; text-decoration: none; border: none; cursor: pointer; transition: all 0.3s ease; font-size: 0.9rem; display: inline-block;">Contact</a></li>
+    </ul>
   </div>
 </nav>
