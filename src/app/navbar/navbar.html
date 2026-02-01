@@ -1,18 +1,34 @@
-<nav style="background: #0a1628; border-bottom: 1px solid rgba(0, 212, 255, 0.1); padding: 1rem 2rem; position: sticky; top: 0; z-index: 1000;">
-  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1400px; margin: 0 auto;">
+<nav class="navbar">
+  <div class="navbar-container">
     <!-- Logo -->
-    <div style="display: flex; align-items: center; gap: 0.7rem;">
-      <i class="bi bi-rocket-takeoff" style="color: #00d4ff; font-size: 1.3rem; font-weight: 700;"></i>
-      <a routerLink="/" style="font-size: 1.2rem; font-weight: 700; color: white; text-decoration: none;">Futuron Labs</a>
-    </div>
+    <a routerLink="/" class="navbar-logo">
+      <i class="bi bi-rocket-takeoff"></i>
+      <span>Futuron Labs</span>
+    </a>
 
-    <!-- Navigation Links -->
-    <ul style="display: flex; gap: 2.5rem; list-style: none; margin: 0; padding: 0; align-items: center;">
-      <li><a routerLink="/services" style="color: #b0b5c0; font-weight: 500; text-decoration: none; transition: color 0.3s ease; font-size: 0.95rem;">Services</a></li>
-      <li><a href="#" style="color: #b0b5c0; font-weight: 500; text-decoration: none; transition: color 0.3s ease; font-size: 0.95rem;">Why Us</a></li>
-      <li><a href="#" style="color: #b0b5c0; font-weight: 500; text-decoration: none; transition: color 0.3s ease; font-size: 0.95rem;">Experience</a></li>
-      <li><a routerLink="/about" style="color: #b0b5c0; font-weight: 500; text-decoration: none; transition: color 0.3s ease; font-size: 0.95rem;">About</a></li>
-      <li><a routerLink="/contact" style="background: #00d4ff; color: #0a1628; padding: 0.6rem 1.8rem; border-radius: 50px; font-weight: 700; text-decoration: none; border: none; cursor: pointer; transition: all 0.3s ease; font-size: 0.9rem; display: inline-block;">Contact</a></li>
+    <!-- Desktop Navigation Menu -->
+    <ul class="navbar-menu">
+      <li><a routerLink="/services">Services</a></li>
+      <li><a href="#">Why Us</a></li>
+      <li><a href="#">Experience</a></li>
+      <li><a routerLink="/about">About</a></li>
+      <li><a routerLink="/contact" class="contact-btn">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger Button -->
+    <button class="hamburger-btn" (click)="toggleMenu()" aria-label="Toggle menu">
+      <i class="bi bi-list"></i>
+    </button>
+  </div>
+
+  <!-- Mobile Navigation Menu -->
+  <div class="mobile-menu" [ngClass]="{'open': isMenuOpen}">
+    <ul>
+      <li><a routerLink="/services" (click)="closeMenu()">Services</a></li>
+      <li><a href="#" (click)="closeMenu()">Why Us</a></li>
+      <li><a href="#" (click)="closeMenu()">Experience</a></li>
+      <li><a routerLink="/about" (click)="closeMenu()">About</a></li>
+      <li><a routerLink="/contact" class="contact-btn" (click)="closeMenu()">Contact</a></li>
     </ul>
   </div>
 </nav>
