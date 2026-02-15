@@ -3,22 +3,28 @@
   <!-- Background Pattern -->
   <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; opacity: 0.1; background-image: url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><defs><pattern id=%22grid%22 width=%22100%22 height=%22100%22 patternUnits=%22userSpaceOnUse%22><path d=%22M 100 0 L 0 0 0 100%22 fill=%22none%22 stroke=%22fe0266%22 stroke-width=%220.5%22/></pattern></defs><rect width=%22100%25%22 height=%22100%25%22 fill=%22url(%23grid)%22/></svg>'); z-index: 0;"></div>
   <div style="max-width: 900px; margin: 0 auto; position: relative; z-index: 1;">
-    <div style="display: inline-flex; align-items: center; gap: 0.5rem; border: 1px solid rgba(254, 2, 102, 0.5); border-radius: 50px; padding: 0.6rem 1.5rem; margin-bottom: 2rem; background: rgba(254, 2, 102, 0.1); color: #fe0266; font-size: 0.9rem; font-weight: 500;">
-      <i class="bi bi-lightning-charge" style="font-size: 0.8rem;"></i> Innovation Meets Excellence
+    <div style="display: inline-flex; align-items: center; gap: 0.5rem; border: 1px solid rgba(254, 2, 102, 0.5); border-radius: 50px; padding: 0.6rem 1.5rem; margin-bottom: 2rem; background: rgba(254, 2, 102, 0.1); color: #fe0266; font-size: 0.9rem; font-weight: 500; animation: slideInUp 0.6s ease-out;">
+      <i class="bi bi-lightning-charge" style="font-size: 0.8rem; animation: bounce 2s infinite;"></i> Innovation Meets Excellence
     </div>
-    <h1 style="font-size: 6rem; font-weight: 900; margin: 0 0 1rem 0; line-height: 1; letter-spacing: -0.03em;">
+    <h1 style="font-size: 6rem; font-weight: 900; margin: 0 0 1rem 0; line-height: 1; letter-spacing: -0.03em; animation: slideInUp 0.6s ease-out 0.1s both;">
       Futuron <span style="color: #fe0266;">Labs</span>
     </h1>
-    <p style="font-size: 2rem; color: #fe0266; font-weight: 600; margin: 0 0 2rem 0; letter-spacing: -0.01em;">Future. Built. Today.</p>
-    <p style="font-size: 1rem; color: #b0b5c0; line-height: 1.8; max-width: 700px; margin: 0 auto 0.8rem; letter-spacing: 0.2px;">
+    <p style="font-size: 2rem; color: #fe0266; font-weight: 600; margin: 0 0 2rem 0; letter-spacing: -0.01em; animation: slideInUp 0.6s ease-out 0.2s both;">Future. Built. Today.</p>
+    <p style="font-size: 1rem; color: #b0b5c0; line-height: 1.8; max-width: 700px; margin: 0 auto 0.8rem; letter-spacing: 0.2px; animation: slideInUp 0.6s ease-out 0.3s both;">
       We build secure, scalable, and beautifully designed digital products that help businesses move faster and smarter.
     </p>
-    <p style="font-size: 1rem; color: #b0b5c0; line-height: 1.8; max-width: 700px; margin: 0 auto 2.5rem; letter-spacing: 0.2px;">
+    <p style="font-size: 1rem; color: #b0b5c0; line-height: 1.8; max-width: 700px; margin: 0 auto 2.5rem; letter-spacing: 0.2px; animation: slideInUp 0.6s ease-out 0.4s both;">
       From mobile apps to enterprise-grade web platforms, Futuron Labs turns ideas into future-ready technology.
     </p>
-    <a routerLink="/contact" style="display: inline-flex; align-items: center; gap: 0.5rem; background: #fe0266; color: #0a1628; padding: 1rem 2.2rem; border-radius: 50px; font-weight: 700; text-decoration: none; transition: all 0.3s ease; border: none; font-size: 0.95rem; box-shadow: 0 10px 30px rgba(254, 2, 102, 0.3); cursor: pointer;">
-      Get a Free Consultation <i class="bi bi-arrow-right" style="font-size: 0.85rem;"></i>
+    <a routerLink="/contact" style="display: inline-flex; align-items: center; gap: 0.5rem; background: #fe0266; color: #0a1628; padding: 1rem 2.2rem; border-radius: 50px; font-weight: 700; text-decoration: none; transition: all 0.3s ease; border: none; font-size: 0.95rem; box-shadow: 0 10px 30px rgba(254, 2, 102, 0.3); cursor: pointer; animation: slideInUp 0.6s ease-out 0.5s both; position: relative; overflow: hidden;">
+      <span style="position: relative; z-index: 1;">Get a Free Consultation <i class="bi bi-arrow-right" style="font-size: 0.85rem;"></i></span>
     </a>
+  </div>
+
+  <!-- Scroll Indicator -->
+  <div style="position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 0.5rem; animation: bounce 2s infinite;">
+    <p style="color: #b0b5c0; font-size: 0.8rem; margin: 0; letter-spacing: 0.5px;">Scroll to explore</p>
+    <i class="bi bi-chevron-double-down" style="color: #fe0266; font-size: 1.2rem;"></i>
   </div>
 </section>
 

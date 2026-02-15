@@ -512,6 +512,218 @@ footer {
   }
 }
 
+/* ===== ANIMATIONS & TRANSITIONS ===== */
+
+/* Keyframe animations */
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes glowPulse {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(254, 2, 102, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(254, 2, 102, 0.6);
+  }
+}
+
+@keyframes shimmer {
+  0% { background-position: -1000px 0; }
+  100% { background-position: 1000px 0; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+/* Card Hover Effects */
+[style*="background: linear-gradient(135deg, rgba(254, 2, 102"]  {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[style*="background: linear-gradient(135deg, rgba(254, 2, 102"]:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(254, 2, 102, 0.2) !important;
+  border-color: rgba(254, 2, 102, 0.4) !important;
+}
+
+/* Button Animations */
+a[style*="background: #fe0266"],
+button[style*="background: #fe0266"] {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+a[style*="background: #fe0266"]:hover,
+button[style*="background: #fe0266"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 40px rgba(254, 2, 102, 0.35) !important;
+}
+
+a[style*="background: #fe0266"]:active,
+button[style*="background: #fe0266"]:active {
+  transform: translateY(0);
+}
+
+/* Form Input Enhancement */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea,
+select {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  background-color: rgba(254, 2, 102, 0.05) !important;
+  border: 1px solid rgba(254, 2, 102, 0.2) !important;
+  color: #ffffff !important;
+}
+
+input[type="text"]::placeholder,
+input[type="email"]::placeholder,
+input[type="tel"]::placeholder,
+textarea::placeholder {
+  color: rgba(176, 181, 192, 0.6) !important;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  background-color: rgba(254, 2, 102, 0.1) !important;
+  border-color: rgba(254, 2, 102, 0.4) !important;
+  box-shadow: 0 0 0 3px rgba(254, 2, 102, 0.15) !important;
+}
+
+input[style*="padding: 0.8rem"]:disabled,
+textarea[style*="padding: 0.8rem"]:disabled,
+select[style*="padding: 0.8rem"]:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Link Animations */
+a:not([style*="display: inline-flex"]):not([style*="background"]) {
+  position: relative;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:not([style*="display: inline-flex"]):not([style*="background"])::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #fe0266;
+  transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+a:not([style*="display: inline-flex"]):not([style*="background"]):hover::after {
+  width: 100%;
+}
+
+/* Icon Animations */
+i.bi {
+  transition: transform 0.3s ease;
+}
+
+a:hover i.bi {
+  transform: translateX(3px);
+}
+
+/* Badge Pulse Animation */
+div[style*="display: inline-flex; align-items: center; gap: 0.5rem; border: 1px solid rgba(254, 2, 102"] {
+  animation: slideInUp 0.6s ease-out;
+}
+
+/* Service Card Animation */
+div[style*="background: linear-gradient(135deg, rgba(254, 2, 102, 0.08)"] {
+  animation: slideInUp 0.6s ease-out;
+}
+
+/* Section Fade In */
+section {
+  animation: fadeIn 0.8s ease-out;
+}
+
+/* Stats Number Animation */
+div[style*="color: #fe0266; font-size: 2rem; font-weight: 800"] {
+  transition: transform 0.3s ease;
+}
+
+div[style*="color: #fe0266; font-size: 2rem; font-weight: 800"]:hover {
+  transform: scale(1.1);
+}
+
+/* Navbar Link Enhancement */
+nav a {
+  transition: color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+nav a:hover {
+  color: #fe0266;
+}
+
+/* Tag/Pill Animation */
+span[style*="background: rgba(254, 2, 102, 0.15)"] {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+span[style*="background: rgba(254, 2, 102, 0.15)"]:hover {
+  background-color: rgba(254, 2, 102, 0.25) !important;
+  border-color: rgba(254, 2, 102, 0.5) !important;
+  transform: translateY(-2px);
+}
+
+/* Accessibility: Focus States */
+a:focus,
+button:focus,
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 2px solid #fe0266;
+  outline-offset: 2px;
+}
+
+/* Skip to content link */
+a[href="#main"] {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #fe0266;
+  color: white;
+  padding: 8px 16px;
+  z-index: 100;
+  border-radius: 4px;
+}
+
+a[href="#main"]:focus {
+  top: 0;
+}
+
 /* ===== COMPREHENSIVE RESPONSIVE DESIGN ===== */
 
 /* Tablets (768px and below) */
