@@ -242,6 +242,10 @@
 
 /* Tablets and below (768px) */
 @media (max-width: 768px) {
+  .navbar-container {
+    padding: 0 1rem;
+  }
+
   .navbar {
     padding: 0.75rem 1.5rem;
   }
