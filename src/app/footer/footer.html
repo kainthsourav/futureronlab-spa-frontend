@@ -1,11 +1,12 @@
-<footer style="background: #0a1628; border-top: 1px solid rgba(0, 212, 255, 0.15); padding: 2.5rem 2rem;">
+<footer style="background: #0a1628; border-top: 1px solid rgba(254, 2, 102, 0.15); padding: 2.5rem 2rem;">
   <div style="max-width: 1400px; margin: 0 auto;">
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; align-items: center;">
       
       <!-- Left: Brand -->
       <div style="display: flex; align-items: center; gap: 0.7rem;">
-        <i class="bi bi-rocket-takeoff" style="color: #00d4ff; font-size: 1.5rem; font-weight: 700;"></i>
-        <a href="/" style="text-decoration: none; color: #00d4ff; font-size: 1.2rem; font-weight: 700;">Futuron Labs</a>
+        <a [routerLink]="['/']" style="text-decoration: none;">
+          <img src="/logos/SVG/Futuron%20Logo%20Horizontal%20-%20COLOR.svg" alt="Futuron Labs" style="height: 45px;" />
+        </a>
       </div>
 
       <!-- Center: Copyright -->
