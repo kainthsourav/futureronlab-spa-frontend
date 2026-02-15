@@ -1,18 +1,17 @@
 <nav class="navbar">
   <div class="navbar-container">
-    <!-- Logo -->
+    <!-- Logo Icon with Text -->
     <a routerLink="/" class="navbar-logo">
-      <i class="bi bi-rocket-takeoff"></i>
-      <span>Futuron Labs</span>
+      <img src="/logos/SVG/Futuron%20Logo%20Horizontal%20-%20COLOR.svg" alt="Futuron Labs" style="height: 50px;" />
     </a>
 
     <!-- Desktop Navigation Menu -->
     <ul class="navbar-menu">
-      <li><a routerLink="/services">Services</a></li>
-      <li><a href="#">Why Us</a></li>
-      <li><a href="#">Experience</a></li>
-      <li><a routerLink="/about">About</a></li>
-      <li><a routerLink="/contact" class="contact-btn">Contact</a></li>
+      <li><a routerLink="/services" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Services</a></li>
+      <li><a href="#" class="nav-link">Why Us</a></li>
+      <li><a href="#" class="nav-link">Experience</a></li>
+      <li><a routerLink="/about" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">About</a></li>
+      <li><a routerLink="/contact" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" class="contact-btn">Contact</a></li>
     </ul>
 
     <!-- Hamburger Button -->
@@ -23,6 +22,9 @@
 
   <!-- Mobile Navigation Menu -->
   <div class="mobile-menu" [ngClass]="{'open': isMenuOpen}">
+    <div class="mobile-menu-header">
+      <img src="/logos/SVG/Futuron%20Icon%20-%20COLOR.svg" alt="Futuron Labs" style="height: 40px; width: 40px;" />
+    </div>
     <ul>
       <li><a routerLink="/services" (click)="closeMenu()">Services</a></li>
       <li><a href="#" (click)="closeMenu()">Why Us</a></li>
