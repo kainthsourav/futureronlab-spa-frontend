@@ -1,5 +1,5 @@
 .navbar {
-  background: linear-gradient(90deg, #1a2332 0%, #0a1628 100%);
+  background: #000000;
   backdrop-filter: blur(10px);
   border-bottom: 1.5px solid #fe0266;
   padding: 1rem 2rem;
