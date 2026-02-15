@@ -1,0 +1,61 @@
+/* Footer Styling */
+footer a {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+footer a[href^="/"]:hover,
+footer a[href^="mailto:"]:hover,
+footer a[href^="tel:"]:hover {
+  color: #fe0266 !important;
+}
+
+/* Social Icons */
+footer a[style*="width: 40px; height: 40px"] {
+  animation: slideInUp 0.6s ease-out;
+}
+
+footer a[style*="width: 40px; height: 40px"]:hover {
+  background-color: rgba(254, 2, 102, 0.3) !important;
+  border-color: rgba(254, 2, 102, 0.6) !important;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(254, 2, 102, 0.2);
+}
+
+/* Keyframe for slide in */
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Footer responsive grid */
+@media (max-width: 768px) {
+  footer {
+    padding: 2rem 1.5rem !important;
+  }
+
+  footer [style*="grid-template-columns: repeat(auto-fit"] {
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem !important;
+  }
+
+  footer [style*="grid-template-columns: 1fr 1fr 1fr"] {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  footer h4 {
+    font-size: 0.85rem !important;
+  }
+
+  footer [style*="display: flex; gap: 0.8rem"] {
+    justify-content: flex-start !important;
+  }
+}

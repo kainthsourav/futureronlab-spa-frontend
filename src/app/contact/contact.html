@@ -1,8 +1,8 @@
 <!-- Contact Header -->
-<section style="background: linear-gradient(135deg, #0a1628 0%, #051a2e 100%); padding: 5rem 2rem; text-align: center; border-top: 1px solid rgba(0, 212, 255, 0.15);">
+<section style="background: linear-gradient(135deg, #0a1628 0%, #051a2e 100%); padding: 5rem 2rem; text-align: center; border-top: 1px solid rgba(254, 2, 102, 0.15);">
   <div style="max-width: 1000px; margin: 0 auto;">
     <h1 style="font-size: 3.5rem; font-weight: 800; margin: 0 0 1.5rem 0; line-height: 1.2; letter-spacing: -0.02em; color: white;">
-      Get In <span style="color: #00d4ff;">Touch</span>
+      Get In <span style="color: #fe0266;">Touch</span>
     </h1>
     <p style="font-size: 1.1rem; color: #b0b5c0; line-height: 1.8;">We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
   </div>
@@ -13,20 +13,20 @@
   <div style="max-width: 1200px; margin: 0 auto;">
     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;">
       <!-- Contact Form -->
-      <div style="background: linear-gradient(135deg, rgba(0, 212, 255, 0.08) 0%, rgba(0, 212, 255, 0.02) 100%); border: 1px solid rgba(0, 212, 255, 0.2); border-radius: 1.2rem; padding: 2.5rem;">
+      <div style="background: linear-gradient(135deg, rgba(254, 2, 102, 0.08) 0%, rgba(254, 2, 102, 0.02) 100%); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 1.2rem; padding: 2.5rem;">
         <h2 style="font-size: 1.5rem; font-weight: 700; margin: 0 0 2rem 0; color: white;">Send us a Message</h2>
         <form>
           <div style="margin-bottom: 1.5rem;">
-            <label style="display: block; font-size: 0.95rem; font-weight: 600; margin-bottom: 0.6rem; color: white;">Full Name</label>
-            <input type="text" placeholder="Your name" style="width: 100%; padding: 0.8rem 1rem; background: rgba(0, 212, 255, 0.05); border: 1px solid rgba(0, 212, 255, 0.2); border-radius: 0.8rem; color: white; font-size: 0.95rem; box-sizing: border-box;">
+            <label for="fullName" style="display: block; font-size: 0.95rem; font-weight: 600; margin-bottom: 0.6rem; color: white;">Full Name</label>
+            <input id="fullName" type="text" placeholder="Your name" aria-label="Full Name" required style="width: 100%; padding: 0.8rem 1rem; background: rgba(254, 2, 102, 0.05); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 0.8rem; color: white; font-size: 0.95rem; box-sizing: border-box; transition: all 0.3s ease;">
           </div>
           <div style="margin-bottom: 1.5rem;">
-            <label style="display: block; font-size: 0.95rem; font-weight: 600; margin-bottom: 0.6rem; color: white;">Email Address</label>
-            <input type="email" placeholder="your.email@company.com" style="width: 100%; padding: 0.8rem 1rem; background: rgba(0, 212, 255, 0.05); border: 1px solid rgba(0, 212, 255, 0.2); border-radius: 0.8rem; color: white; font-size: 0.95rem; box-sizing: border-box;">
+            <label for="emailAddress" style="display: block; font-size: 0.95rem; font-weight: 600; margin-bottom: 0.6rem; color: white;">Email Address</label>
+            <input id="emailAddress" type="email" placeholder="your.email@company.com" aria-label="Email Address" required style="width: 100%; padding: 0.8rem 1rem; background: rgba(254, 2, 102, 0.05); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 0.8rem; color: white; font-size: 0.95rem; box-sizing: border-box; transition: all 0.3s ease;">
           </div>
           <div style="margin-bottom: 1.5rem;">
-            <label style="display: block; font-size: 0.95rem; font-weight: 600; margin-bottom: 0.6rem; color: white;">Subject</label>
-            <select style="width: 100%; padding: 0.8rem 1rem; background: rgba(0, 212, 255, 0.05); border: 1px solid rgba(0, 212, 255, 0.2); border-radius: 0.8rem; color: white; font-size: 0.95rem; box-sizing: border-box;">
+            <label for="subject" style="display: block; font-size: 0.95rem; font-weight: 600; margin-bottom: 0.6rem; color: white;">Subject</label>
+            <select id="subject" aria-label="Subject" required style="width: 100%; padding: 0.8rem 1rem; background: rgba(254, 2, 102, 0.05); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 0.8rem; color: white; font-size: 0.95rem; box-sizing: border-box; transition: all 0.3s ease;">
               <option style="background: #0a1628; color: white;">Select a subject</option>
               <option style="background: #0a1628; color: white;">Web Development</option>
               <option style="background: #0a1628; color: white;">Mobile Apps</option>
@@ -35,11 +35,11 @@
             </select>
           </div>
           <div style="margin-bottom: 2rem;">
-            <label style="display: block; font-size: 0.95rem; font-weight: 600; margin-bottom: 0.6rem; color: white;">Message</label>
-            <textarea placeholder="Tell us about your project..." style="width: 100%; padding: 0.8rem 1rem; background: rgba(0, 212, 255, 0.05); border: 1px solid rgba(0, 212, 255, 0.2); border-radius: 0.8rem; color: white; font-size: 0.95rem; height: 140px; box-sizing: border-box; resize: vertical; font-family: inherit;"></textarea>
+            <label for="message" style="display: block; font-size: 0.95rem; font-weight: 600; margin-bottom: 0.6rem; color: white;">Message</label>
+            <textarea id="message" placeholder="Tell us about your project..." aria-label="Message" required style="width: 100%; padding: 0.8rem 1rem; background: rgba(254, 2, 102, 0.05); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 0.8rem; color: white; font-size: 0.95rem; height: 140px; box-sizing: border-box; resize: vertical; font-family: inherit; transition: all 0.3s ease;"></textarea>
           </div>
-          <button type="submit" style="width: 100%; padding: 0.9rem 1.8rem; background: #00d4ff; color: #0a1628; border: none; border-radius: 50px; font-weight: 700; font-size: 1rem; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 8px 20px rgba(0, 212, 255, 0.3);">
-            <i class="bi bi-send" style="margin-right: 0.5rem;"></i>Send Message
+          <button type="submit" style="width: 100%; padding: 0.9rem 1.8rem; background: #fe0266; color: white; border: none; border-radius: 50px; font-weight: 700; font-size: 1rem; cursor: pointer; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); box-shadow: 0 8px 20px rgba(254, 2, 102, 0.3); position: relative; overflow: hidden;">
+            <span style="position: relative; z-index: 1;"><i class="bi bi-send" style="margin-right: 0.5rem;"></i>Send Message</span>
           </button>
         </form>
       </div>
@@ -47,35 +47,35 @@
       <!-- Contact Information -->
       <div style="display: flex; flex-direction: column; gap: 1.5rem;">
         <!-- Email Card -->
-        <div style="background: linear-gradient(135deg, rgba(0, 212, 255, 0.08) 0%, rgba(0, 212, 255, 0.02) 100%); border: 1px solid rgba(0, 212, 255, 0.2); border-radius: 1.2rem; padding: 2rem;">
+        <div style="background: linear-gradient(135deg, rgba(254, 2, 102, 0.08) 0%, rgba(254, 2, 102, 0.02) 100%); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 1.2rem; padding: 2rem;">
           <div style="display: flex; gap: 1.5rem;">
-            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #00d4ff 0%, #0088cc 100%); border-radius: 0.8rem; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: white; flex-shrink: 0;">
+            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #fe0266 0%, #c70273 100%); border-radius: 0.8rem; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: white; flex-shrink: 0;">
               <i class="bi bi-envelope-fill"></i>
             </div>
             <div>
               <h3 style="font-size: 1.1rem; font-weight: 700; margin: 0 0 0.5rem 0; color: white;">Email</h3>
-              <a href="mailto:hello@futuronlabs.com" style="color: #00d4ff; text-decoration: none; font-weight: 600;">hello@futuronlabs.com</a>
+              <a href="mailto:hello@futuronlabs.com" style="color: #fe0266; text-decoration: none; font-weight: 600;">hello@futuronlabs.com</a>
             </div>
           </div>
         </div>
 
         <!-- Phone Card -->
-        <div style="background: linear-gradient(135deg, rgba(99, 102, 241, 0.08) 0%, rgba(99, 102, 241, 0.02) 100%); border: 1px solid rgba(99, 102, 241, 0.2); border-radius: 1.2rem; padding: 2rem;">
+        <div style="background: linear-gradient(135deg, rgba(254, 2, 102, 0.08) 0%, rgba(254, 2, 102, 0.02) 100%); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 1.2rem; padding: 2rem;">
           <div style="display: flex; gap: 1.5rem;">
-            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%); border-radius: 0.8rem; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: white; flex-shrink: 0;">
+            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #fe0266 0%, #c70273 100%); border-radius: 0.8rem; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: white; flex-shrink: 0;">
               <i class="bi bi-telephone-fill"></i>
             </div>
             <div>
               <h3 style="font-size: 1.1rem; font-weight: 700; margin: 0 0 0.5rem 0; color: white;">Phone</h3>
-              <a href="tel:+1-555-123-4567" style="color: #00d4ff; text-decoration: none; font-weight: 600;">+1 (555) 123-4567</a>
+              <a href="tel:+1-555-123-4567" style="color: #fe0266; text-decoration: none; font-weight: 600;">+1 (555) 123-4567</a>
             </div>
           </div>
         </div>
 
         <!-- Location Card -->
-        <div style="background: linear-gradient(135deg, rgba(236, 72, 153, 0.08) 0%, rgba(236, 72, 153, 0.02) 100%); border: 1px solid rgba(236, 72, 153, 0.2); border-radius: 1.2rem; padding: 2rem;">
+        <div style="background: linear-gradient(135deg, rgba(254, 2, 102, 0.08) 0%, rgba(254, 2, 102, 0.02) 100%); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 1.2rem; padding: 2rem;">
           <div style="display: flex; gap: 1.5rem;">
-            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #ec4899 0%, #db2777 100%); border-radius: 0.8rem; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: white; flex-shrink: 0;">
+            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #fe0266 0%, #c70273 100%); border-radius: 0.8rem; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: white; flex-shrink: 0;">
               <i class="bi bi-geo-alt-fill"></i>
             </div>
             <div>
@@ -86,9 +86,9 @@
         </div>
 
         <!-- Hours Card -->
-        <div style="background: linear-gradient(135deg, rgba(217, 70, 239, 0.08) 0%, rgba(217, 70, 239, 0.02) 100%); border: 1px solid rgba(217, 70, 239, 0.2); border-radius: 1.2rem; padding: 2rem;">
+        <div style="background: linear-gradient(135deg, rgba(254, 2, 102, 0.08) 0%, rgba(254, 2, 102, 0.02) 100%); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 1.2rem; padding: 2rem;">
           <div style="display: flex; gap: 1.5rem;">
-            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #d946ef 0%, #c71e8e 100%); border-radius: 0.8rem; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: white; flex-shrink: 0;">
+            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #fe0266 0%, #c70273 100%); border-radius: 0.8rem; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: white; flex-shrink: 0;">
               <i class="bi bi-clock-fill"></i>
             </div>
             <div>
