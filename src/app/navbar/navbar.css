@@ -97,7 +97,7 @@
 
 .navbar-menu .contact-btn {
   background: #fe0266;
-  color: #fff;
+  color: #fff !important;
   padding: 0.6rem 1.8rem;
   border-radius: 50px;
   font-weight: 700;
@@ -116,9 +116,12 @@
   height: 100%;
   background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
   transition: left 0.5s ease;
+  z-index: 0;
 }
 
 .navbar-menu .contact-btn:hover {
+  background: #ff1a7a;
+  color: #fff !important;
   box-shadow: 0 8px 30px rgba(254, 2, 102, 0.5), 0 0 20px rgba(254, 2, 102, 0.4);
   transform: translateY(-2px);
 }
@@ -220,7 +223,7 @@
 
 .mobile-menu .contact-btn {
   background: #fe0266;
-  color: #fff;
+  color: #fff !important;
   padding: 0.6rem 1.8rem;
   border-radius: 50px;
   font-weight: 700;
@@ -232,7 +235,10 @@
 }
 
 .mobile-menu .contact-btn:hover {
+  background: #ff1a7a;
+  color: #fff !important;
   box-shadow: 0 8px 20px rgba(254, 2, 102, 0.4);
+  transform: scale(1.02);
 }
 
 .mobile-menu.open {
