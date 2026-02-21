@@ -16,6 +16,11 @@
       <div style="background: linear-gradient(135deg, rgba(254, 2, 102, 0.08) 0%, rgba(254, 2, 102, 0.02) 100%); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 1.2rem; padding: 2.5rem;">
         <h2 style="font-size: 1.5rem; font-weight: 700; margin: 0 0 2rem 0; color: white;">Send us a Message</h2>
         <form [formGroup]="contactForm" (ngSubmit)="onSubmit()" autocomplete="off">
+          <!-- Honeypot field - hidden from users, catches bots -->
+          <div style="position: absolute; left: -9999px; opacity: 0; pointer-events: none;" aria-hidden="true">
+            <label for="website">Website</label>
+            <input type="text" id="website" name="website" formControlName="website" tabindex="-1" autocomplete="off">
+          </div>
           <div style="margin-bottom: 1.5rem;">
             <label for="fullName" style="display: block; font-size: 0.95rem; font-weight: 600; margin-bottom: 0.6rem; color: white;">Full Name</label>
             <input id="fullName" type="text" name="name" formControlName="name" placeholder="Your name" aria-label="Full Name" autocomplete="off" required style="width: 100%; padding: 0.8rem 1rem; background: rgba(254, 2, 102, 0.05); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 0.8rem; color: white; font-size: 0.95rem; box-sizing: border-box; transition: all 0.3s ease;">

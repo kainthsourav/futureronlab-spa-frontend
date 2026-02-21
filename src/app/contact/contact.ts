@@ -20,7 +20,8 @@ export class Contact {
     name: ['', Validators.required],
     email: ['', [Validators.required, Validators.email]],
     subject: ['', Validators.required],
-    message: ['', Validators.required]
+    message: ['', Validators.required],
+    website: [''] // Honeypot field - should remain empty
   });
 
   protected shouldShowError(fieldName: 'name' | 'email' | 'subject' | 'message'): boolean {
@@ -49,7 +50,8 @@ export class Contact {
           name: formValue.name,
           email: formValue.email,
           subject: formValue.subject,
-          message: formValue.message
+          message: formValue.message,
+          website: formValue.website // Honeypot field
         })
       });
 
