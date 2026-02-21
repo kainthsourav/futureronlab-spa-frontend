@@ -27,8 +27,8 @@
         <h4 style="color: white; font-size: 1rem; font-weight: 700; margin: 0 0 1.5rem 0;">Company</h4>
         <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.8rem;">
           <li><a [routerLink]="['/about']" style="color: #b0b5c0; text-decoration: none; transition: color 0.3s ease; font-size: 0.9rem;">About Us</a></li>
-          <li><a href="#" style="color: #b0b5c0; text-decoration: none; transition: color 0.3s ease; font-size: 0.9rem;">Careers</a></li>
-        <li><a href="#" (click)="showContactNotification($event)" style="color: #b0b5c0; text-decoration: none; transition: color 0.3s ease; font-size: 0.9rem;">Contact</a></li>
+          <li><a href="#" (click)="showContactNotification($event)" style="color: #b0b5c0; text-decoration: none; transition: color 0.3s ease; font-size: 0.9rem;">Careers</a></li>
+          <li><a href="#"  style="color: #b0b5c0; text-decoration: none; transition: color 0.3s ease; font-size: 0.9rem;">Contact</a></li>
         </ul>
       </div>
 
@@ -51,6 +51,18 @@
         </div>
       </div>
     </div>
+
+    @if (isContactWindowOpen()) {
+      <div class="contact-window" role="status" aria-live="polite">
+        <div class="contact-window__content">
+          <div>
+            <p class="contact-window__title">Get in touch</p>
+            <p class="contact-window__text">Email: contact@futuronlabs.com</p>
+          </div>
+          <a href="#" (click)="closeContactNotification($event)" class="contact-window__close">Close</a>
+        </div>
+      </div>
+    }
 
     <!-- Social Links -->
     <div style="border-top: 1px solid rgba(254, 2, 102, 0.15); padding-top: 2rem; margin-bottom: 2rem;">

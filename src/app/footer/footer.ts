@@ -1,4 +1,4 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { Component, ChangeDetectionStrategy, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
 @Component({
@@ -10,9 +10,16 @@ import { RouterLink } from '@angular/router';
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class Footer {
+  protected readonly isContactWindowOpen = signal(false);
+
   showContactNotification(event: PointerEvent): void {
     event.preventDefault();
-    window.alert('Please contact us at contact@futuronlabs.com');
+    this.isContactWindowOpen.set(true);
+  }
+
+  closeContactNotification(event: PointerEvent): void {
+    event.preventDefault();
+    this.isContactWindowOpen.set(false);
   }
 
 }
