@@ -1,4 +1,4 @@
-import { Component, ChangeDetectionStrategy, inject } from '@angular/core';
+import { Component, ChangeDetectionStrategy, inject, signal } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { CommonModule } from '@angular/common';
 
@@ -12,19 +12,49 @@ import { CommonModule } from '@angular/common';
 })
 export class Contact {
   private fb = inject(FormBuilder);
+  protected readonly isSubmitting = signal(false);
+  protected readonly submitState = signal<'idle' | 'success' | 'error'>('idle');
 
-  contactForm = this.fb.group({
+  protected readonly contactForm = this.fb.nonNullable.group({
     name: ['', Validators.required],
     email: ['', [Validators.required, Validators.email]],
+    subject: ['', Validators.required],
     message: ['', Validators.required]
   });
 
-  onSubmit() {
-    if (this.contactForm.valid) {
-      console.log('Form submitted:', this.contactForm.value);
-      // Here you could send to a service
-      alert('Thank you for your message!');
+  protected async onSubmit(): Promise<void> {
+    if (this.contactForm.invalid || this.isSubmitting()) {
+      this.contactForm.markAllAsTouched();
+      return;
+    }
+
+    this.isSubmitting.set(true);
+    this.submitState.set('idle');
+
+    const formValue = this.contactForm.getRawValue();
+
+    try {
+      const response = await fetch('/.netlify/functions/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: formValue.name,
+          email: formValue.email,
+          subject: formValue.subject,
+          message: formValue.message
+        })
+      });
+
+      if (!response.ok) {
+        throw new Error('Contact form submission failed.');
+      }
+
+      this.submitState.set('success');
       this.contactForm.reset();
+    } catch {
+      this.submitState.set('error');
+    } finally {
+      this.isSubmitting.set(false);
     }
   }
 }

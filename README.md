@@ -57,3 +57,18 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+## Contact Form Email Delivery
+
+The contact page sends mail through a Netlify Function at `/.netlify/functions/contact`.
+
+- Validation is enforced in UI and server-side (`name`, `email`, `subject`, `message` are required).
+- Recipient defaults to `contact@futuronlabs.com`.
+
+Set these environment variables in Netlify:
+
+- `RESEND_API_KEY`: API key from Resend.
+- `CONTACT_FROM_EMAIL`: verified sender email in Resend (for example `noreply@futuronlabs.com`).
+- `CONTACT_TO_EMAIL`: `contact@futuronlabs.com`.
+
+After setting these variables and deploying on Netlify, Contact form submissions are emailed to `contact@futuronlabs.com`.

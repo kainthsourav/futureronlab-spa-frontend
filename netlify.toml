@@ -2,5 +2,8 @@
   command = "ng build --configuration production"
   publish = "dist/Futurelronab/browser"
 
+[functions]
+  directory = "netlify/functions"
+
 [[plugins]]
   package = "@netlify/angular-runtime"
