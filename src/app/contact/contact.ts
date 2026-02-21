@@ -46,12 +46,15 @@ export class Contact {
       });
 
       if (!response.ok) {
+        const errorData = await response.json().catch(() => ({}));
+        console.error('Contact form error:', response.status, errorData);
         throw new Error('Contact form submission failed.');
       }
 
       this.submitState.set('success');
       this.contactForm.reset();
-    } catch {
+    } catch (error) {
+      console.error('Contact form submission error:', error);
       this.submitState.set('error');
     } finally {
       this.isSubmitting.set(false);

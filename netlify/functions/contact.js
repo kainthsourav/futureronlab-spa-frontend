@@ -43,14 +43,22 @@ exports.handler = async (event) => {
   const toEmail = process.env.CONTACT_TO_EMAIL || 'contact@futuronlabs.com';
   const fromEmail = process.env.CONTACT_FROM_EMAIL;
 
+  console.log('Environment check:', {
+    hasApiKey: !!apiKey,
+    hasFromEmail: !!fromEmail,
+    toEmail,
+  });
+
   if (!apiKey || !fromEmail) {
+    console.error('Missing configuration:', { hasApiKey: !!apiKey, hasFromEmail: !!fromEmail });
     return json(500, { error: 'Email service is not configured' });
   }
 
   const resend = new Resend(apiKey);
 
   try {
-    const { error } = await resend.emails.send({
+    console.log('Sending email from', fromEmail, 'to', toEmail);
+    const { data, error } = await resend.emails.send({
       from: fromEmail,
       to: [toEmail],
       subject: `[Website Contact] ${subject}`,
@@ -59,9 +67,12 @@ exports.handler = async (event) => {
     });
 
     if (error) {
+      console.error('Resend error:', error);
       return json(502, { error: 'Failed to send email', providerError: error.message });
     }
-  } catch {
+    console.log('Email sent successfully:', data);
+  } catch (err) {
+    console.error('Exception sending email:', err);
     return json(502, { error: 'Failed to send email' });
   }
 
