@@ -59,11 +59,24 @@ exports.handler = async (event) => {
   try {
     console.log('Sending email from', fromEmail, 'to', toEmail);
     const { data, error } = await resend.emails.send({
-      from: fromEmail,
+      from: `${name} <${fromEmail}>`,
       to: [toEmail],
-      subject: `[Website Contact] ${subject}`,
+      subject: `[Website Contact] ${subject} - from ${email}`,
       replyTo: email,
-      html: `<p><strong>Name:</strong> ${name}</p><p><strong>Email:</strong> ${email}</p><p><strong>Subject:</strong> ${subject}</p><p><strong>Message:</strong></p><p>${message.replace(/\n/g, '<br>')}</p>`,
+      html: `<div style="font-family: Arial, sans-serif; padding: 20px; background: #f5f5f5;">
+        <div style="background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+          <h2 style="color: #fe0266; margin-top: 0;">New Contact Form Submission</h2>
+          <div style="margin: 20px 0; padding: 15px; background: #f9f9f9; border-left: 4px solid #fe0266;">
+            <p style="margin: 5px 0;"><strong>From:</strong> ${name}</p>
+            <p style="margin: 5px 0;"><strong>Email:</strong> <a href="mailto:${email}" style="color: #fe0266;">${email}</a></p>
+            <p style="margin: 5px 0;"><strong>Subject:</strong> ${subject}</p>
+          </div>
+          <div style="margin-top: 20px;">
+            <strong>Message:</strong>
+            <p style="margin-top: 10px; line-height: 1.6;">${message.replace(/\n/g, '<br>')}</p>
+          </div>
+        </div>
+      </div>`,
     });
 
     if (error) {
