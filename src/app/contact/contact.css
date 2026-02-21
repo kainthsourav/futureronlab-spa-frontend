@@ -1,0 +1,15 @@
+/* Contact Component Responsive Styles */
+
+/* Grid stacking for mobile */
+@media (max-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1fr !important;
+    gap: 2rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-grid {
+    gap: 1.5rem !important;
+  }
+}

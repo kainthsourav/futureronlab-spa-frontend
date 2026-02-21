@@ -1,20 +1,20 @@
 <!-- Contact Header -->
-<section style="background: linear-gradient(135deg, #0a1628 0%, #051a2e 100%); padding: 5rem 2rem; text-align: center; border-top: 1px solid rgba(254, 2, 102, 0.15);">
+<section style="background: linear-gradient(135deg, #0a1628 0%, #051a2e 100%); padding: clamp(3rem, 8vw, 5rem) clamp(1rem, 4vw, 2rem); text-align: center; border-top: 1px solid rgba(254, 2, 102, 0.15);">
   <div style="max-width: 1000px; margin: 0 auto;">
-    <h1 style="font-size: 3.5rem; font-weight: 800; margin: 0 0 1.5rem 0; line-height: 1.2; letter-spacing: -0.02em; color: white;">
+    <h1 style="font-size: clamp(2rem, 6vw, 3.5rem); font-weight: 800; margin: 0 0 clamp(1rem, 3vw, 1.5rem) 0; line-height: 1.2; letter-spacing: -0.02em; color: white;">
       Get In <span style="color: #fe0266;">Touch</span>
     </h1>
-    <p style="font-size: 1.1rem; color: #b0b5c0; line-height: 1.8;">We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+    <p style="font-size: clamp(1rem, 2.5vw, 1.1rem); color: #b0b5c0; line-height: 1.8;">We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
   </div>
 </section>
 
 <!-- Contact Section -->
-<section style="background: #0a1628; padding: 5rem 2rem;">
+<section style="background: #0a1628; padding: clamp(3rem, 8vw, 5rem) clamp(1rem, 4vw, 2rem);">
   <div style="max-width: 1200px; margin: 0 auto;">
-    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;">
+    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 3rem;">
       <!-- Contact Form -->
-      <div style="background: linear-gradient(135deg, rgba(254, 2, 102, 0.08) 0%, rgba(254, 2, 102, 0.02) 100%); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 1.2rem; padding: 2.5rem;">
-        <h2 style="font-size: 1.5rem; font-weight: 700; margin: 0 0 2rem 0; color: white;">Send us a Message</h2>
+      <div style="background: linear-gradient(135deg, rgba(254, 2, 102, 0.08) 0%, rgba(254, 2, 102, 0.02) 100%); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 1.2rem; padding: clamp(1.5rem, 4vw, 2.5rem);">
+        <h2 style="font-size: clamp(1.3rem, 3vw, 1.5rem); font-weight: 700; margin: 0 0 clamp(1.5rem, 3vw, 2rem) 0; color: white; text-align: left;">Send us a Message</h2>
         <form [formGroup]="contactForm" (ngSubmit)="onSubmit()" autocomplete="off">
           <!-- Honeypot field - hidden from users, catches bots -->
           <div style="position: absolute; left: -9999px; opacity: 0; pointer-events: none;" aria-hidden="true">
@@ -22,25 +22,25 @@
             <input type="text" id="website" name="website" formControlName="website" tabindex="-1" autocomplete="off">
           </div>
           <div style="margin-bottom: 1.5rem;">
-            <label for="fullName" style="display: block; font-size: 0.95rem; font-weight: 600; margin-bottom: 0.6rem; color: white;">Full Name</label>
-            <input id="fullName" type="text" name="name" formControlName="name" placeholder="Your name" aria-label="Full Name" autocomplete="off" required style="width: 100%; padding: 0.8rem 1rem; background: rgba(254, 2, 102, 0.05); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 0.8rem; color: white; font-size: 0.95rem; box-sizing: border-box; transition: all 0.3s ease;">
+            <label for="fullName" style="display: block; font-size: clamp(0.9rem, 2vw, 0.95rem); font-weight: 600; margin-bottom: 0.6rem; color: white;">Full Name</label>
+            <input id="fullName" type="text" name="name" formControlName="name" placeholder="Your name" aria-label="Full Name" autocomplete="off" required style="width: 100%; padding: clamp(0.7rem, 2vw, 0.8rem) 1rem; background: rgba(254, 2, 102, 0.05); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 0.8rem; color: white; font-size: clamp(0.9rem, 2vw, 0.95rem); box-sizing: border-box; transition: all 0.3s ease;">
             @if (shouldShowError('name')) {
-              <p style="margin: 0.5rem 0 0; color: #ff8fb8; font-size: 0.85rem;">Name is required.</p>
+              <p style="margin: 0.5rem 0 0; color: #ff8fb8; font-size: clamp(0.8rem, 1.8vw, 0.85rem);">Name is required.</p>
             }
           </div>
           <div style="margin-bottom: 1.5rem;">
-            <label for="emailAddress" style="display: block; font-size: 0.95rem; font-weight: 600; margin-bottom: 0.6rem; color: white;">Email Address</label>
-            <input id="emailAddress" type="email" name="email" formControlName="email" placeholder="your.email@company.com" aria-label="Email Address" autocomplete="off" required style="width: 100%; padding: 0.8rem 1rem; background: rgba(254, 2, 102, 0.05); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 0.8rem; color: white; font-size: 0.95rem; box-sizing: border-box; transition: all 0.3s ease;">
+            <label for="emailAddress" style="display: block; font-size: clamp(0.9rem, 2vw, 0.95rem); font-weight: 600; margin-bottom: 0.6rem; color: white;">Email Address</label>
+            <input id="emailAddress" type="email" name="email" formControlName="email" placeholder="your.email@company.com" aria-label="Email Address" autocomplete="off" required style="width: 100%; padding: clamp(0.7rem, 2vw, 0.8rem) 1rem; background: rgba(254, 2, 102, 0.05); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 0.8rem; color: white; font-size: clamp(0.9rem, 2vw, 0.95rem); box-sizing: border-box; transition: all 0.3s ease;">
             @if (shouldShowError('email') && contactForm.controls.email.hasError('required')) {
-              <p style="margin: 0.5rem 0 0; color: #ff8fb8; font-size: 0.85rem;">Email is required.</p>
+              <p style="margin: 0.5rem 0 0; color: #ff8fb8; font-size: clamp(0.8rem, 1.8vw, 0.85rem);">Email is required.</p>
             }
             @if (shouldShowError('email') && contactForm.controls.email.hasError('email')) {
-              <p style="margin: 0.5rem 0 0; color: #ff8fb8; font-size: 0.85rem;">Enter a valid email address.</p>
+              <p style="margin: 0.5rem 0 0; color: #ff8fb8; font-size: clamp(0.8rem, 1.8vw, 0.85rem);">Enter a valid email address.</p>
             }
           </div>
           <div style="margin-bottom: 1.5rem;">
-            <label for="subject" style="display: block; font-size: 0.95rem; font-weight: 600; margin-bottom: 0.6rem; color: white;">Subject</label>
-            <select id="subject" name="subject" formControlName="subject" aria-label="Subject" required style="width: 100%; padding: 0.8rem 1rem; background: rgba(254, 2, 102, 0.05); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 0.8rem; color: white; font-size: 0.95rem; box-sizing: border-box; transition: all 0.3s ease;">
+            <label for="subject" style="display: block; font-size: clamp(0.9rem, 2vw, 0.95rem); font-weight: 600; margin-bottom: 0.6rem; color: white;">Subject</label>
+            <select id="subject" name="subject" formControlName="subject" aria-label="Subject" required style="width: 100%; padding: clamp(0.7rem, 2vw, 0.8rem) 1rem; background: rgba(254, 2, 102, 0.05); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 0.8rem; color: white; font-size: clamp(0.9rem, 2vw, 0.95rem); box-sizing: border-box; transition: all 0.3s ease;">
               <option value="" style="background: #0a1628; color: white;">Select a subject</option>
               <option value="Web Development" style="background: #0a1628; color: white;">Web Development</option>
               <option value="Mobile Apps" style="background: #0a1628; color: white;">Mobile Apps</option>
@@ -48,65 +48,65 @@
               <option value="Consulting" style="background: #0a1628; color: white;">Consulting</option>
             </select>
             @if (shouldShowError('subject')) {
-              <p style="margin: 0.5rem 0 0; color: #ff8fb8; font-size: 0.85rem;">Subject is required.</p>
+              <p style="margin: 0.5rem 0 0; color: #ff8fb8; font-size: clamp(0.8rem, 1.8vw, 0.85rem);">Subject is required.</p>
             }
           </div>
           <div style="margin-bottom: 2rem;">
-            <label for="message" style="display: block; font-size: 0.95rem; font-weight: 600; margin-bottom: 0.6rem; color: white;">Message</label>
-            <textarea id="message" name="message" formControlName="message" placeholder="Tell us about your project..." aria-label="Message" autocomplete="off" required style="width: 100%; padding: 0.8rem 1rem; background: rgba(254, 2, 102, 0.05); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 0.8rem; color: white; font-size: 0.95rem; height: 140px; box-sizing: border-box; resize: vertical; font-family: inherit; transition: all 0.3s ease;"></textarea>
+            <label for="message" style="display: block; font-size: clamp(0.9rem, 2vw, 0.95rem); font-weight: 600; margin-bottom: 0.6rem; color: white;">Message</label>
+            <textarea id="message" name="message" formControlName="message" placeholder="Tell us about your project..." aria-label="Message" autocomplete="off" required style="width: 100%; padding: clamp(0.7rem, 2vw, 0.8rem) 1rem; background: rgba(254, 2, 102, 0.05); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 0.8rem; color: white; font-size: clamp(0.9rem, 2vw, 0.95rem); height: 140px; box-sizing: border-box; resize: vertical; font-family: inherit; transition: all 0.3s ease;"></textarea>
             @if (shouldShowError('message')) {
-              <p style="margin: 0.5rem 0 0; color: #ff8fb8; font-size: 0.85rem;">Message is required.</p>
+              <p style="margin: 0.5rem 0 0; color: #ff8fb8; font-size: clamp(0.8rem, 1.8vw, 0.85rem);">Message is required.</p>
             }
           </div>
-          <button type="submit" [disabled]="contactForm.invalid || isSubmitting()" style="width: 100%; padding: 0.9rem 1.8rem; background: #fe0266; color: white; border: none; border-radius: 50px; font-weight: 700; font-size: 1rem; cursor: pointer; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); box-shadow: 0 8px 20px rgba(254, 2, 102, 0.3); position: relative; overflow: hidden; opacity: 1;">
+          <button type="submit" [disabled]="contactForm.invalid || isSubmitting()" style="width: 100%; padding: clamp(0.8rem, 2vw, 0.9rem) clamp(1.5rem, 3vw, 1.8rem); background: #fe0266; color: white; border: none; border-radius: 50px; font-weight: 700; font-size: clamp(0.95rem, 2vw, 1rem); cursor: pointer; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); box-shadow: 0 8px 20px rgba(254, 2, 102, 0.3); position: relative; overflow: hidden; opacity: 1;">
             <span style="position: relative; z-index: 1;"><i class="bi bi-send" style="margin-right: 0.5rem;"></i>{{ isSubmitting() ? 'Sending...' : 'Send Message' }}</span>
           </button>
           @if (submitState() === 'success') {
-            <p style="margin: 1rem 0 0; color: #6fe3a2; font-size: 0.9rem;">Message sent successfully. We will contact you soon.</p>
+            <p style="margin: 1rem 0 0; color: #6fe3a2; font-size: clamp(0.85rem, 2vw, 0.9rem);">Message sent successfully. We will contact you soon.</p>
           }
           @if (submitState() === 'error') {
-            <p style="margin: 1rem 0 0; color: #ff8fb8; font-size: 0.9rem;">Unable to send right now. Please try again.</p>
+            <p style="margin: 1rem 0 0; color: #ff8fb8; font-size: clamp(0.85rem, 2vw, 0.9rem);">Unable to send right now. Please try again.</p>
           }
         </form>
       </div>
 
       <!-- Contact Information -->
-      <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+      <div style="display: flex; flex-direction: column; gap: clamp(1.2rem, 3vw, 1.5rem);">
         <!-- Email Card -->
-        <div style="background: linear-gradient(135deg, rgba(254, 2, 102, 0.08) 0%, rgba(254, 2, 102, 0.02) 100%); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 1.2rem; padding: 2rem;">
-          <div style="display: flex; gap: 1.5rem;">
-            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #fe0266 0%, #c70273 100%); border-radius: 0.8rem; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: white; flex-shrink: 0;">
+        <div style="background: linear-gradient(135deg, rgba(254, 2, 102, 0.08) 0%, rgba(254, 2, 102, 0.02) 100%); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 1.2rem; padding: clamp(1.5rem, 4vw, 2rem);">
+          <div style="display: flex; gap: clamp(1rem, 3vw, 1.5rem);">
+            <div style="width: clamp(45px, 10vw, 50px); height: clamp(45px, 10vw, 50px); background: linear-gradient(135deg, #fe0266 0%, #c70273 100%); border-radius: 0.8rem; display: flex; align-items: center; justify-content: center; font-size: clamp(1.3rem, 3vw, 1.5rem); color: white; flex-shrink: 0;">
               <i class="bi bi-envelope-fill"></i>
             </div>
             <div>
-              <h3 style="font-size: 1.1rem; font-weight: 700; margin: 0 0 0.5rem 0; color: white;">Email</h3>
-              <a href="mailto:contact@futuronlabs.com" style="color: #fe0266; text-decoration: none; font-weight: 600;">contact@futuronlabs.com</a>
+              <h3 style="font-size: clamp(1rem, 2.5vw, 1.1rem); font-weight: 700; margin: 0 0 0.5rem 0; color: white;">Email</h3>
+              <a href="mailto:contact@futuronlabs.com" style="color: #fe0266; text-decoration: none; font-weight: 600; font-size: clamp(0.9rem, 2vw, 1rem);">contact@futuronlabs.com</a>
             </div>
           </div>
         </div>
 
         <!-- Location Card -->
-        <div style="background: linear-gradient(135deg, rgba(254, 2, 102, 0.08) 0%, rgba(254, 2, 102, 0.02) 100%); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 1.2rem; padding: 2rem;">
-          <div style="display: flex; gap: 1.5rem;">
-            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #fe0266 0%, #c70273 100%); border-radius: 0.8rem; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: white; flex-shrink: 0;">
+        <div style="background: linear-gradient(135deg, rgba(254, 2, 102, 0.08) 0%, rgba(254, 2, 102, 0.02) 100%); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 1.2rem; padding: clamp(1.5rem, 4vw, 2rem);">
+          <div style="display: flex; gap: clamp(1rem, 3vw, 1.5rem);">
+            <div style="width: clamp(45px, 10vw, 50px); height: clamp(45px, 10vw, 50px); background: linear-gradient(135deg, #fe0266 0%, #c70273 100%); border-radius: 0.8rem; display: flex; align-items: center; justify-content: center; font-size: clamp(1.3rem, 3vw, 1.5rem); color: white; flex-shrink: 0;">
               <i class="bi bi-geo-alt-fill"></i>
             </div>
             <div>
-              <h3 style="font-size: 1.1rem; font-weight: 700; margin: 0 0 0.5rem 0; color: white;">Location</h3>
-              <p style="margin: 0; color: #b0b5c0;">Ontario, Canada</p>
+              <h3 style="font-size: clamp(1rem, 2.5vw, 1.1rem); font-weight: 700; margin: 0 0 0.5rem 0; color: white;">Location</h3>
+              <p style="margin: 0; color: #b0b5c0; font-size: clamp(0.9rem, 2vw, 1rem);">Ontario, Canada</p>
             </div>
           </div>
         </div>
 
         <!-- Hours Card -->
-        <div style="background: linear-gradient(135deg, rgba(254, 2, 102, 0.08) 0%, rgba(254, 2, 102, 0.02) 100%); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 1.2rem; padding: 2rem;">
-          <div style="display: flex; gap: 1.5rem;">
-            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #fe0266 0%, #c70273 100%); border-radius: 0.8rem; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: white; flex-shrink: 0;">
+        <div style="background: linear-gradient(135deg, rgba(254, 2, 102, 0.08) 0%, rgba(254, 2, 102, 0.02) 100%); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 1.2rem; padding: clamp(1.5rem, 4vw, 2rem);">
+          <div style="display: flex; gap: clamp(1rem, 3vw, 1.5rem);">
+            <div style="width: clamp(45px, 10vw, 50px); height: clamp(45px, 10vw, 50px); background: linear-gradient(135deg, #fe0266 0%, #c70273 100%); border-radius: 0.8rem; display: flex; align-items: center; justify-content: center; font-size: clamp(1.3rem, 3vw, 1.5rem); color: white; flex-shrink: 0;">
               <i class="bi bi-clock-fill"></i>
             </div>
             <div>
-              <h3 style="font-size: 1.1rem; font-weight: 700; margin: 0 0 0.5rem 0; color: white;">Business Hours</h3>
-              <p style="margin: 0; color: #b0b5c0;">Mon - Fri: 9:00 AM - 6:00 PM PST</p>
+              <h3 style="font-size: clamp(1rem, 2.5vw, 1.1rem); font-weight: 700; margin: 0 0 0.5rem 0; color: white;">Business Hours</h3>
+              <p style="margin: 0; color: #b0b5c0; font-size: clamp(0.9rem, 2vw, 1rem);">Mon - Fri: 9:00 AM - 6:00 PM PST</p>
             </div>
           </div>
         </div>

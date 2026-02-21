@@ -1,0 +1,17 @@
+/* About Component Responsive Styles */
+
+/* Grid stacking for mobile */
+@media (max-width: 768px) {
+  .about-hero-grid,
+  .about-values-grid {
+    grid-template-columns: 1fr !important;
+    gap: clamp(1.5rem, 4vw, 2rem) !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-hero-grid,
+  .about-values-grid {
+    gap: 2rem !important;
+  }
+}
