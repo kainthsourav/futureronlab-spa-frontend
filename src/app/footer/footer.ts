@@ -10,5 +10,9 @@ import { RouterLink } from '@angular/router';
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class Footer {
+  showContactNotification(event: PointerEvent): void {
+    event.preventDefault();
+    window.alert('Please contact us at contact@futuronlabs.com');
+  }
 
 }
