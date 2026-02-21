@@ -14,6 +14,7 @@ export class Contact {
   private fb = inject(FormBuilder);
   protected readonly isSubmitting = signal(false);
   protected readonly submitState = signal<'idle' | 'success' | 'error'>('idle');
+  protected readonly isSubmitAttempted = signal(false);
 
   protected readonly contactForm = this.fb.nonNullable.group({
     name: ['', Validators.required],
@@ -22,7 +23,14 @@ export class Contact {
     message: ['', Validators.required]
   });
 
+  protected shouldShowError(fieldName: 'name' | 'email' | 'subject' | 'message'): boolean {
+    const field = this.contactForm.controls[fieldName];
+    return (field.touched || this.isSubmitAttempted()) && field.invalid;
+  }
+
   protected async onSubmit(): Promise<void> {
+    this.isSubmitAttempted.set(true);
+    
     if (this.contactForm.invalid || this.isSubmitting()) {
       this.contactForm.markAllAsTouched();
       return;
@@ -53,6 +61,7 @@ export class Contact {
 
       this.submitState.set('success');
       this.contactForm.reset();
+      this.isSubmitAttempted.set(false);
     } catch (error) {
       console.error('Contact form submission error:', error);
       this.submitState.set('error');

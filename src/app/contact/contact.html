@@ -15,21 +15,21 @@
       <!-- Contact Form -->
       <div style="background: linear-gradient(135deg, rgba(254, 2, 102, 0.08) 0%, rgba(254, 2, 102, 0.02) 100%); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 1.2rem; padding: 2.5rem;">
         <h2 style="font-size: 1.5rem; font-weight: 700; margin: 0 0 2rem 0; color: white;">Send us a Message</h2>
-        <form [formGroup]="contactForm" (ngSubmit)="onSubmit()">
+        <form [formGroup]="contactForm" (ngSubmit)="onSubmit()" autocomplete="off">
           <div style="margin-bottom: 1.5rem;">
             <label for="fullName" style="display: block; font-size: 0.95rem; font-weight: 600; margin-bottom: 0.6rem; color: white;">Full Name</label>
-            <input id="fullName" type="text" name="name" formControlName="name" placeholder="Your name" aria-label="Full Name" required style="width: 100%; padding: 0.8rem 1rem; background: rgba(254, 2, 102, 0.05); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 0.8rem; color: white; font-size: 0.95rem; box-sizing: border-box; transition: all 0.3s ease;">
-            @if (contactForm.controls.name.touched && contactForm.controls.name.invalid) {
+            <input id="fullName" type="text" name="name" formControlName="name" placeholder="Your name" aria-label="Full Name" autocomplete="off" required style="width: 100%; padding: 0.8rem 1rem; background: rgba(254, 2, 102, 0.05); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 0.8rem; color: white; font-size: 0.95rem; box-sizing: border-box; transition: all 0.3s ease;">
+            @if (shouldShowError('name')) {
               <p style="margin: 0.5rem 0 0; color: #ff8fb8; font-size: 0.85rem;">Name is required.</p>
             }
           </div>
           <div style="margin-bottom: 1.5rem;">
             <label for="emailAddress" style="display: block; font-size: 0.95rem; font-weight: 600; margin-bottom: 0.6rem; color: white;">Email Address</label>
-            <input id="emailAddress" type="email" name="email" formControlName="email" placeholder="your.email@company.com" aria-label="Email Address" required style="width: 100%; padding: 0.8rem 1rem; background: rgba(254, 2, 102, 0.05); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 0.8rem; color: white; font-size: 0.95rem; box-sizing: border-box; transition: all 0.3s ease;">
-            @if (contactForm.controls.email.touched && contactForm.controls.email.hasError('required')) {
+            <input id="emailAddress" type="email" name="email" formControlName="email" placeholder="your.email@company.com" aria-label="Email Address" autocomplete="off" required style="width: 100%; padding: 0.8rem 1rem; background: rgba(254, 2, 102, 0.05); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 0.8rem; color: white; font-size: 0.95rem; box-sizing: border-box; transition: all 0.3s ease;">
+            @if (shouldShowError('email') && contactForm.controls.email.hasError('required')) {
               <p style="margin: 0.5rem 0 0; color: #ff8fb8; font-size: 0.85rem;">Email is required.</p>
             }
-            @if (contactForm.controls.email.touched && contactForm.controls.email.hasError('email')) {
+            @if (shouldShowError('email') && contactForm.controls.email.hasError('email')) {
               <p style="margin: 0.5rem 0 0; color: #ff8fb8; font-size: 0.85rem;">Enter a valid email address.</p>
             }
           </div>
@@ -42,14 +42,14 @@
               <option value="Security" style="background: #0a1628; color: white;">Security</option>
               <option value="Consulting" style="background: #0a1628; color: white;">Consulting</option>
             </select>
-            @if (contactForm.controls.subject.touched && contactForm.controls.subject.invalid) {
+            @if (shouldShowError('subject')) {
               <p style="margin: 0.5rem 0 0; color: #ff8fb8; font-size: 0.85rem;">Subject is required.</p>
             }
           </div>
           <div style="margin-bottom: 2rem;">
             <label for="message" style="display: block; font-size: 0.95rem; font-weight: 600; margin-bottom: 0.6rem; color: white;">Message</label>
-            <textarea id="message" name="message" formControlName="message" placeholder="Tell us about your project..." aria-label="Message" required style="width: 100%; padding: 0.8rem 1rem; background: rgba(254, 2, 102, 0.05); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 0.8rem; color: white; font-size: 0.95rem; height: 140px; box-sizing: border-box; resize: vertical; font-family: inherit; transition: all 0.3s ease;"></textarea>
-            @if (contactForm.controls.message.touched && contactForm.controls.message.invalid) {
+            <textarea id="message" name="message" formControlName="message" placeholder="Tell us about your project..." aria-label="Message" autocomplete="off" required style="width: 100%; padding: 0.8rem 1rem; background: rgba(254, 2, 102, 0.05); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 0.8rem; color: white; font-size: 0.95rem; height: 140px; box-sizing: border-box; resize: vertical; font-family: inherit; transition: all 0.3s ease;"></textarea>
+            @if (shouldShowError('message')) {
               <p style="margin: 0.5rem 0 0; color: #ff8fb8; font-size: 0.85rem;">Message is required.</p>
             }
           </div>
