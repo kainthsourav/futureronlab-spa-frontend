@@ -193,13 +193,16 @@
 .mobile-menu-header {
   display: flex;
   justify-content: center;
+  align-items: center;
   padding: 1rem 0;
   border-bottom: 1px solid rgba(254, 2, 102, 0.15);
+  margin-bottom: 0.5rem;
 }
 
 .mobile-menu-header img {
   height: 40px;
   width: 40px;
+  object-fit: contain;
 }
 
 .mobile-menu a {
@@ -277,15 +280,15 @@
   }
 
   .navbar-container {
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
   }
 
   .navbar-logo {
     font-size: 1rem;
   }
 
-  .navbar-logo i {
-    font-size: 1.1rem;
+  .navbar-logo img {
+    height: 40px;
   }
 
   .hamburger-btn {
@@ -295,12 +298,19 @@
 
   .mobile-menu {
     width: 100%;
-    position: relative;
-    margin: 1rem 0 0 0;
-    padding: 1rem 0 0 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    margin: 0;
+    padding: 1rem 1.5rem;
   }
 
   .mobile-menu.open {
     display: flex;
+  }
+
+  .mobile-menu-header {
+    display: none;
   }
 }
