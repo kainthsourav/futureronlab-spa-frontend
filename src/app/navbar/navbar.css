@@ -4,8 +4,8 @@
   border-bottom: 0.667px solid rgba(51, 2, 153, 0.10);
   display: flex;
   width: 100%;
-  min-height: 76.667px;
-  padding: 16px 64px 0.667px 64px;
+  min-height: 76px;
+  padding: 0.9rem 2rem;
   flex-direction: column;
   align-items: flex-start;
   position: sticky;
@@ -24,7 +24,7 @@
   flex-shrink: 0;
   align-self: stretch;
   width: 100%;
-  max-width: 1690px;
+  max-width: 1400px;
   margin: 0 auto;
 }
 
@@ -289,10 +289,6 @@
   color: #fff !important;
   box-shadow: 0 8px 20px rgba(51, 2, 153, 0.4);
   transform: scale(1.02);
-}
-
-.mobile-menu.open {
-  display: flex;
 }
 
 .navbar {

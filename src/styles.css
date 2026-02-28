@@ -33,6 +33,10 @@
   --spacing-xl: 2rem;
   --spacing-2xl: 3rem;
   --spacing-3xl: 4rem;
+  --section-pad-desktop: 2.5rem;
+  --section-pad-tablet: 2.25rem;
+  --section-pad-mobile: 1.75rem;
+  --section-pad-small: 1.5rem;
   
   /* Typography */
   --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
@@ -81,7 +85,7 @@ main {
 
 /* ===== SHARED LAYOUT UTILITIES ===== */
 .frl-section {
-  padding: 1.2rem clamp(1rem, 4vw, 2rem) 1.2rem;
+  padding: var(--section-pad-desktop) clamp(1rem, 4vw, 2rem);
 }
 
 .frl-section-top-border {
@@ -173,9 +177,9 @@ main {
   border-radius: 22369600px;
   background: linear-gradient(96deg, #330299 9.6%, #FF0266 90.63%);
   display: inline-flex;
-  padding: 19px 40px 21px 34px;
+  padding: 0.9rem 1.6rem;
   align-items: center;
-  gap: 1.292px;
+  gap: 0.4rem;
   color: #FFF;
   text-align: center;
   font-family: Arial;
@@ -409,12 +413,12 @@ main {
   }
 
   .frl-cta-pill {
-    width: auto !important;
+    width: auto;
     max-width: 100%;
     justify-content: center;
-    padding: 0.65rem 1.05rem !important;
-    font-size: 15px !important;
-    line-height: 1.2 !important;
+    padding: 0.65rem 1.05rem;
+    font-size: 15px;
+    line-height: 1.2;
   }
 }
 
@@ -994,11 +998,11 @@ a[href="#main"]:focus {
   /* Sections padding */
   .frl-section,
   .section {
-    padding: 3rem 1.5rem !important;
+    padding: var(--section-pad-tablet) 1.5rem;
   }
 
   footer {
-    padding: 2rem 1rem !important;
+    padding: 2rem 1rem;
   }
 }
 
@@ -1016,45 +1020,45 @@ a[href="#main"]:focus {
   }
 
   h1 {
-    font-size: 1.8rem !important;
-    line-height: 1.2 !important;
+    font-size: 1.8rem;
+    line-height: 1.2;
   }
 
   h2 {
-    font-size: 1.4rem !important;
-    line-height: 1.25 !important;
+    font-size: 1.4rem;
+    line-height: 1.25;
   }
 
   /* Sections */
   .frl-section,
   .section {
-    padding: 2rem 1rem !important;
+    padding: var(--section-pad-mobile) 1rem;
   }
 
   /* Footer */
   footer {
-    padding: 1.5rem 1rem !important;
+    padding: 1.5rem 1rem;
   }
 
   /* Forms */
   input, textarea, select {
-    width: 100% !important;
-    font-size: 16px !important;
+    width: 100%;
+    font-size: 16px;
   }
 
   .cta-btn,
   .frl-cta-pill {
-    width: auto !important;
+    width: auto;
     max-width: 100%;
     justify-content: center;
-    padding: 0.65rem 1.05rem !important;
-    font-size: 15px !important;
-    line-height: 1.2 !important;
+    padding: 0.65rem 1.05rem;
+    font-size: 15px;
+    line-height: 1.2;
   }
 
   /* Readability */
   p {
-    line-height: 1.6 !important;
+    line-height: 1.6;
   }
 }
 
@@ -1065,17 +1069,17 @@ a[href="#main"]:focus {
 
   .frl-section,
   .section {
-    padding: 1.5rem 0.85rem !important;
+    padding: var(--section-pad-small) 0.85rem;
   }
 
   h1 {
-    font-size: 1.6rem !important;
-    line-height: 1.2 !important;
+    font-size: 1.6rem;
+    line-height: 1.2;
   }
 
   h2 {
-    font-size: 1.25rem !important;
-    line-height: 1.25 !important;
+    font-size: 1.25rem;
+    line-height: 1.25;
   }
 
   .cta-btn,
@@ -1083,9 +1087,9 @@ a[href="#main"]:focus {
     width: auto;
     max-width: 100%;
     justify-content: center;
-    padding: 0.55rem 0.9rem !important;
-    font-size: 14px !important;
-    line-height: 1.25 !important;
+    padding: 0.55rem 0.9rem;
+    font-size: 14px;
+    line-height: 1.25;
   }
 
   .frl-intro-pill-hero,
@@ -1102,15 +1106,15 @@ a[href="#main"]:focus {
 @media (max-height: 430px) and (orientation: landscape) {
   .frl-section,
   .section {
-    padding-top: 1.25rem !important;
-    padding-bottom: 1.25rem !important;
+    padding-top: 1.25rem;
+    padding-bottom: 1.25rem;
   }
 
   .cta-btn,
   .frl-cta-pill {
-    padding: 0.65rem 1rem !important;
-    font-size: 15px !important;
-    line-height: 1.2 !important;
+    padding: 0.65rem 1rem;
+    font-size: 15px;
+    line-height: 1.2;
   }
 }
 

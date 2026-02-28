@@ -134,73 +134,6 @@
   white-space: nowrap;
 }
 
-.footer-social-wrap {
-  border-top: 1px solid rgba(254, 2, 102, 0.15);
-  padding-top: 1.5rem;
-  margin-bottom: 1.5rem;
-}
-
-.footer-social-row {
-  display: flex;
-  gap: 1rem;
-  align-items: center;
-  flex-wrap: wrap;
-  justify-content: center;
-}
-
-.footer-social-title {
-  width: 100%;
-  text-align: center;
-  margin-bottom: 0.5rem;
-  color: #fe0266;
-  font-weight: 600;
-  font-size: 0.95rem;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-}
-
-.footer-social-icons {
-  display: flex;
-  gap: 1rem;
-  justify-content: center;
-}
-
-.footer-social-link {
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.1rem;
-  color: #fe0266;
-  text-decoration: none;
-  background: rgba(254, 2, 102, 0.15);
-  border: 1px solid rgba(254, 2, 102, 0.3);
-  transition: all 0.3s ease;
-  animation: slideInUp 0.6s ease-out;
-}
-
-.footer-social-link:hover,
-.footer-social-link:focus-visible {
-  background-color: rgba(134, 2, 132, 0.28) !important;
-  border-color: rgba(255, 2, 102, 0.55) !important;
-  transform: translateY(-4px);
-  box-shadow: 0 8px 20px rgba(134, 2, 132, 0.28);
-}
-
-/* Keyframe for slide in */
-@keyframes slideInUp {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
 .footer-bottom {
   border-top: 1px solid rgba(254, 2, 102, 0.15);
   padding-top: 1.5rem;
@@ -231,24 +164,24 @@
 
 @media (min-width: 769px) {
   .footer-bottom {
-    flex-direction: row !important;
-    justify-content: space-between !important;
-    text-align: left !important;
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
   }
   
   .footer-bottom > div:first-child {
-    text-align: left !important;
+    text-align: left;
   }
   
   .footer-bottom > div:last-child {
-    text-align: right !important;
+    text-align: right;
   }
 }
 
 /* Footer responsive grid */
 @media (max-width: 768px) {
   .footer-root {
-    padding: 2.5rem 1.5rem 1.5rem !important;
+    padding: 2.5rem 1.5rem 1.5rem;
   }
 
   .contact-window__content {
@@ -264,18 +197,14 @@
 
 @media (max-width: 480px) {
   .footer-root {
-    padding: 2rem 1rem 1rem !important;
+    padding: 2rem 1rem 1rem;
   }
 
   .footer-col-title {
-    font-size: 1rem !important;
-  }
-
-  .footer-social-icons {
-    justify-content: center;
+    font-size: 1rem;
   }
   
   .footer-bottom {
-    gap: 1.2rem !important;
+    gap: 1.2rem;
   }
 }
