@@ -124,7 +124,7 @@ main {
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   text-align: center;
-  font-family: Arial;
+  font-family: var(--font-family);
   font-size: clamp(2rem, 6vw, 48px);
   font-style: normal;
   font-weight: 700;
@@ -184,7 +184,7 @@ main {
   gap: 0.4rem;
   color: #FFF;
   text-align: center;
-  font-family: Arial;
+  font-family: var(--font-family);
   font-size: 18px;
   font-style: normal;
   font-weight: 700;
@@ -519,7 +519,7 @@ a:hover {
   background: linear-gradient(96deg, #330299 9.6%, #FF0266 90.63%);
   color: white !important;
   text-align: center;
-  font-family: Arial;
+  font-family: var(--font-family);
   font-size: 18px;
   font-style: normal;
   font-weight: 700;

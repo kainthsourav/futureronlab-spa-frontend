@@ -47,7 +47,7 @@
 
 .home-hero-title {
   text-align: center;
-  font-family: Arial;
+  font-family: var(--font-family);
   font-size: clamp(3rem, 11vw, 96px);
   font-style: normal;
   font-weight: 700;
@@ -63,7 +63,7 @@
 .home-hero-tagline {
   color: #fff;
   text-align: center;
-  font-family: Arial;
+  font-family: var(--font-family);
   font-size: 36px;
   font-style: normal;
   font-weight: 700;
@@ -76,7 +76,7 @@
 .home-hero-copy {
   color: #fff;
   text-align: center;
-  font-family: Arial;
+  font-family: var(--font-family);
   font-size: 20px;
   font-style: normal;
   font-weight: 400;
@@ -148,7 +148,7 @@
 .home-what-copy-accent {
   color: #ad87ff;
   text-align: center;
-  font-family: Arial;
+  font-family: var(--font-family);
   font-size: 18px;
   font-style: normal;
   font-weight: 400;
@@ -279,7 +279,7 @@
 }
 
 .home-about-brand {
-  font-family: Arial;
+  font-family: var(--font-family);
   font-style: normal;
   font-weight: 700;
 }
