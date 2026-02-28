@@ -1,5 +1,5 @@
 .contact-header {
-  background: linear-gradient(135deg, #0a1628 0%, #051a2e 100%);
+  background: var(--site-bg-gradient);
   padding-top: clamp(3rem, 8vw, 5rem);
 }
 
@@ -15,7 +15,7 @@
 }
 
 .contact-section {
-  background: #0a1628;
+  background: var(--site-bg-gradient);
   padding-bottom: clamp(3rem, 8vw, 5rem);
 }
 

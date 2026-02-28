@@ -1,5 +1,5 @@
 .whyus-header {
-	background: linear-gradient(135deg, #0a1628 0%, #051a2e 100%);
+	background: var(--site-bg-gradient);
 	padding-top: clamp(3rem, 8vw, 5rem);
 }
 
@@ -8,11 +8,11 @@
 }
 
 .whyus-diff-section {
-	background: #0a1628;
+	background: var(--site-bg-gradient);
 }
 
 .whyus-stats-section {
-	background: linear-gradient(135deg, rgba(254, 2, 102, 0.1) 0%, rgba(254, 2, 102, 0.03) 100%);
+	background: var(--site-bg-gradient);
 }
 
 .whyus-stats-grid {
@@ -35,7 +35,7 @@
 }
 
 .whyus-cta-section {
-	background: #0a1628;
+	background: var(--site-bg-gradient);
 	padding-bottom: 4rem;
 }
 

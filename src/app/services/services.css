@@ -1,5 +1,5 @@
 .services-header {
-	background: #0a1628;
+	background: var(--site-bg-gradient);
 	padding-top: clamp(3rem, 8vw, 5rem);
 }
 
@@ -15,6 +15,6 @@
 }
 
 .services-grid-section {
-	background: #0a1628;
+	background: var(--site-bg-gradient);
 	padding-bottom: clamp(3rem, 8vw, 4.5rem);
 }

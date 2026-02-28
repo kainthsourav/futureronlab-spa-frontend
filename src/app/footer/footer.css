@@ -1,5 +1,6 @@
 .footer-root {
-  background: #0a1628;
+  border-top: 0.667px solid rgba(51, 2, 153, 0.10);
+  background: #0A0A0F;
   padding-top: 3rem;
   padding-bottom: 1.5rem;
 }

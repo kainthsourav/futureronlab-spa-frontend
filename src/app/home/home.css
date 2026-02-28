@@ -116,7 +116,7 @@
 .home-services-section,
 .home-experience-section,
 .home-cta-section {
-  background: #0a1628;
+  background: var(--site-bg-gradient);
 }
 
 .home-what-icon {
@@ -157,7 +157,7 @@
 
 .home-benefits-section,
 .home-about-section {
-  background: #1a2332;
+  background: var(--site-bg-gradient);
 }
 
 .home-benefits-note {
