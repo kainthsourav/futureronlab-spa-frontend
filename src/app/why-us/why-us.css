@@ -75,3 +75,21 @@
 		padding-bottom: 2.6rem;
 	}
 }
+
+@media (max-width: 360px) {
+	.whyus-stats-grid {
+		gap: 1rem;
+	}
+
+	.whyus-stat-value {
+		font-size: 2rem;
+	}
+
+	.whyus-stat-label {
+		font-size: 0.95rem;
+	}
+
+	.whyus-cta-section {
+		padding-bottom: 2.2rem;
+	}
+}

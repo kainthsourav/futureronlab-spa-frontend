@@ -185,10 +185,45 @@
     grid-template-columns: 1fr;
     gap: 2rem;
   }
+
+  .contact-form-card,
+  .contact-info-card {
+    padding: 1.35rem;
+  }
+
+  .contact-field {
+    margin-bottom: 1.2rem;
+  }
 }
 
 @media (max-width: 480px) {
   .contact-grid {
     gap: 1.5rem;
+  }
+
+  .contact-form-card,
+  .contact-info-card {
+    padding: 1.1rem;
+  }
+
+  .contact-info-row {
+    gap: 0.85rem;
+  }
+
+  .contact-info-icon {
+    width: 42px;
+    height: 42px;
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .contact-form-title {
+    margin-bottom: 1.2rem;
+  }
+
+  .contact-form-card,
+  .contact-info-card {
+    padding: 0.95rem;
   }
 }

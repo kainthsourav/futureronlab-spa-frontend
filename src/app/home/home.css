@@ -424,3 +424,22 @@
   }
 }
 
+@media (max-width: 360px) {
+  .home-hero {
+    padding: 56px 14px 34px;
+  }
+
+  .home-hero-title {
+    font-size: clamp(1.8rem, 10.5vw, 2.2rem);
+  }
+
+  .home-hero-tagline {
+    font-size: clamp(1.8rem, 10vw, 2.1rem);
+    margin-bottom: 0.85rem;
+  }
+
+  .home-hero-copy {
+    font-size: 15px;
+  }
+}
+
