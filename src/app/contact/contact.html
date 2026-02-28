@@ -58,7 +58,7 @@
               <p style="margin: 0.5rem 0 0; color: #ff8fb8; font-size: clamp(0.8rem, 1.8vw, 0.85rem);">Message is required.</p>
             }
           </div>
-          <button type="submit" [disabled]="contactForm.invalid || isSubmitting()" style="width: 100%; padding: clamp(0.8rem, 2vw, 0.9rem) clamp(1.5rem, 3vw, 1.8rem); background: #fe0266; color: white; border: none; border-radius: 50px; font-weight: 700; font-size: clamp(0.95rem, 2vw, 1rem); cursor: pointer; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); box-shadow: 0 8px 20px rgba(254, 2, 102, 0.3); position: relative; overflow: hidden; opacity: 1;">
+          <button type="submit" [disabled]="isSubmitting()" style="width: 100%; padding: clamp(0.8rem, 2vw, 0.9rem) clamp(1.5rem, 3vw, 1.8rem); background: #fe0266; color: white; border: none; border-radius: 50px; font-weight: 700; font-size: clamp(0.95rem, 2vw, 1rem); cursor: pointer; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); box-shadow: 0 8px 20px rgba(254, 2, 102, 0.3); position: relative; overflow: hidden; opacity: 1;">
             <span style="position: relative; z-index: 1;"><i class="bi bi-send" style="margin-right: 0.5rem;"></i>{{ isSubmitting() ? 'Sending...' : 'Send Message' }}</span>
           </button>
           @if (submitState() === 'success') {
