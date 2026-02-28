@@ -360,7 +360,7 @@ nav {
 }
 
 .service-card p {
-  color: #D1D5DC !important;
+  color: #FFFFFF !important;
 }
 
 /* ===== SECTIONS ===== */
@@ -600,6 +600,17 @@ button[style*="background: #ff0266"]:active {
   color: #ff0266 !important;
 }
 
+[style*="color: #b0b5c0"],
+[style*="color:#b0b5c0"],
+[style*="color: #B0B5C0"],
+[style*="color:#B0B5C0"],
+[style*="color: rgba(176, 181, 192"],
+[style*="color:rgba(176, 181, 192"],
+[style*="color: rgba(176,181,192"],
+[style*="color:rgba(176,181,192"] {
+  color: #FFFFFF !important;
+}
+
 /* Form Input Enhancement */
 input[type="text"],
 input[type="email"],
@@ -725,13 +736,28 @@ span[style*="background: rgba(254, 2, 102, 0.15)"]:hover {
 }
 
 /* Accessibility: Focus States */
-a:focus,
-button:focus,
-input:focus,
-textarea:focus,
-select:focus {
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
   outline: 2px solid #ff0266;
   outline-offset: 2px;
+}
+
+a:focus:not(:focus-visible),
+button:focus:not(:focus-visible),
+input:focus:not(:focus-visible),
+textarea:focus:not(:focus-visible),
+select:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.cta-btn:focus-visible,
+nav a:focus-visible,
+.navbar-link:focus-visible {
+  box-shadow: 0 0 0 3px rgba(255, 2, 102, 0.3);
+  border-radius: 8px;
 }
 
 /* Skip to content link */
@@ -1112,9 +1138,9 @@ html {
 /* Reduced Motion Support */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
     scroll-behavior: auto !important;
   }
 }
