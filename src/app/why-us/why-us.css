@@ -51,3 +51,27 @@
 .whyus-cta-icon {
 	margin-right: 0.5rem;
 }
+
+@media (max-width: 768px) {
+	.whyus-stats-grid {
+		gap: 2rem;
+	}
+
+	.whyus-cta-section {
+		padding-bottom: 3.2rem;
+	}
+}
+
+@media (max-width: 480px) {
+	.whyus-stats-grid {
+		gap: 1.4rem;
+	}
+
+	.whyus-cta-title {
+		margin-bottom: 1.1rem;
+	}
+
+	.whyus-cta-section {
+		padding-bottom: 2.6rem;
+	}
+}

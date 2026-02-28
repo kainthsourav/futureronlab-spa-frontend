@@ -131,3 +131,39 @@
 .careers-cta-icon {
 	margin-right: 0.5rem;
 }
+
+@media (max-width: 768px) {
+	.careers-perks-grid,
+	.careers-process-grid {
+		gap: 1.75rem;
+	}
+
+	.careers-section-title,
+	.careers-process-title {
+		margin-bottom: 2.2rem;
+	}
+}
+
+@media (max-width: 480px) {
+	.careers-perks-grid,
+	.careers-process-grid {
+		gap: 1.4rem;
+	}
+
+	.careers-perk-icon {
+		width: 60px;
+		height: 60px;
+		font-size: 1.7rem;
+	}
+
+	.careers-process-number {
+		width: 52px;
+		height: 52px;
+		font-size: 1.3rem;
+	}
+
+	.careers-section-title,
+	.careers-process-title {
+		margin-bottom: 1.8rem;
+	}
+}
