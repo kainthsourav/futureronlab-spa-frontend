@@ -1,4 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 import { WhyUs } from './why-us';
 
 describe('WhyUs', () => {
@@ -7,7 +8,8 @@ describe('WhyUs', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [WhyUs]
+      imports: [WhyUs],
+      providers: [provideRouter([])]
     })
     .compileComponents();
 

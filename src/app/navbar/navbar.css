@@ -53,6 +53,11 @@
   vertical-align: middle;
 }
 
+.navbar-logo-img {
+  height: 50px;
+  vertical-align: middle;
+}
+
 .navbar-menu {
   display: flex;
   gap: 2.5rem;
@@ -228,6 +233,12 @@
 }
 
 .mobile-menu-header img {
+  height: 40px;
+  width: 40px;
+  object-fit: contain;
+}
+
+.mobile-menu-logo {
   height: 40px;
   width: 40px;
   object-fit: contain;

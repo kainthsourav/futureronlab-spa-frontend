@@ -1,23 +1,426 @@
-/* Home Component Responsive Styles */
+.home-hero {
+  display: flex;
+  width: 100%;
+  min-height: 461.333px;
+  padding: 96px 64px 64px 64px;
+  box-sizing: border-box;
+  flex-direction: column;
+  align-items: stretch;
+  background-image:
+    linear-gradient(180deg, rgba(10, 10, 15, 0.16) 0%, rgba(15, 15, 26, 0.22) 100%),
+    url('/assets/ImageWithFallback.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
 
-/* Grid stacking for mobile */
+.home-hero-mesh {
+  position: absolute;
+  inset: 0;
+  opacity: 0.15;
+  background:
+    radial-gradient(at 0% 0%, rgba(254, 2, 102, 0.2) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(0, 212, 255, 0.15) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, rgba(157, 78, 221, 0.15) 0px, transparent 50%);
+  background-size: 200% 200%;
+  animation: gradientFlow 15s ease infinite;
+  z-index: 0;
+}
+
+.home-hero-content {
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.home-hero-pill {
+  animation: slideInUp 0.6s ease-out;
+}
+
+.home-hero-pill-icon {
+  font-size: 0.8rem;
+  animation: bounce 2s infinite;
+}
+
+.home-hero-title {
+  text-align: center;
+  font-family: Arial;
+  font-size: clamp(3rem, 11vw, 96px);
+  font-style: normal;
+  font-weight: 700;
+  line-height: clamp(3.5rem, 13vw, 120px);
+  background: linear-gradient(96deg, #860284 9.6%, #ff0266 50.12%, #ff0266 90.63%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0 0 1rem 0;
+  animation: slideInUp 0.6s ease-out 0.1s both;
+}
+
+.home-hero-tagline {
+  color: #fff;
+  text-align: center;
+  font-family: Arial;
+  font-size: 36px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 40px;
+  letter-spacing: 0.9px;
+  margin: 0 0 1.5rem 0;
+  animation: slideInUp 0.6s ease-out 0.2s both;
+}
+
+.home-hero-copy {
+  color: #fff;
+  text-align: center;
+  font-family: Arial;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 28px;
+  max-width: 700px;
+  animation: slideInUp 0.6s ease-out;
+}
+
+.home-hero-copy-top {
+  margin: 0 auto 0.8rem;
+  animation-delay: 0.3s;
+  animation-fill-mode: both;
+}
+
+.home-hero-copy-bottom {
+  margin: 0 auto 2rem;
+  animation-delay: 0.4s;
+  animation-fill-mode: both;
+}
+
+.home-hero-cta {
+  max-width: 100%;
+  animation: slideInUp 0.6s ease-out 0.5s both;
+}
+
+.home-hero-cta-text {
+  position: relative;
+  z-index: 1;
+  color: #fff;
+}
+
+.home-hero-cta-icon {
+  font-size: 0.85rem;
+}
+
+.home-what-section,
+.home-services-section,
+.home-experience-section,
+.home-cta-section {
+  background: #0a1628;
+}
+
+.home-what-icon {
+  font-size: 0.9rem;
+}
+
+.home-what-title,
+.home-services-title,
+.home-benefits-title {
+  margin: 0 0 clamp(2rem, 6vw, 4rem) 0;
+}
+
+.home-what-title {
+  margin-bottom: 1.5rem;
+}
+
+.home-what-copy {
+  font-size: clamp(0.95rem, 2.2vw, 1rem);
+  line-height: 1.8;
+  letter-spacing: 0.2px;
+}
+
+.home-what-copy-main {
+  color: #fff;
+  max-width: 750px;
+  margin: 0 auto 0.8rem;
+}
+
+.home-what-copy-accent {
+  color: #ad87ff;
+  text-align: center;
+  font-family: Arial;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 28px;
+}
+
+.home-benefits-section,
+.home-about-section {
+  background: #1a2332;
+}
+
+.home-benefits-note {
+  font-size: clamp(1rem, 2.5vw, 1.1rem);
+  color: #ad87ff;
+  font-weight: 600;
+  margin-top: clamp(2rem, 5vw, 3.5rem);
+  letter-spacing: 0.3px;
+}
+
+.home-benefits-note-strong {
+  font-weight: 700;
+}
+
+.home-experience-grid,
+.home-about-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 4rem;
+  align-items: center;
+}
+
+.home-split-title {
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  font-weight: 800;
+  margin: 0 0 clamp(1.5rem, 4vw, 2rem) 0;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  text-align: left;
+  background: linear-gradient(96deg, #860284 9.6%, #ff0266 50.12%, #ff0266 90.63%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.home-split-copy {
+  color: #fff;
+  margin: 0;
+  font-size: clamp(0.95rem, 2.2vw, 1rem);
+  line-height: 1.8;
+  letter-spacing: 0.2px;
+  text-align: left;
+}
+
+.home-experience-copy {
+  margin-bottom: clamp(1.5rem, 4vw, 2rem);
+}
+
+.home-checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.home-checklist-item {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.home-checklist-icon {
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+.home-checklist-text {
+  color: #fff;
+  font-weight: 500;
+  line-height: 1.6;
+  font-size: clamp(0.9rem, 2.2vw, 0.95rem);
+}
+
+.home-experience-note {
+  color: #fff;
+  font-style: italic;
+  margin-top: clamp(1.5rem, 4vw, 2.5rem);
+  font-size: clamp(0.85rem, 2vw, 0.9rem);
+  letter-spacing: 0.2px;
+  text-align: left;
+}
+
+.home-image-card {
+  border-radius: 1.2rem;
+  height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.home-image-card-experience {
+  background: linear-gradient(135deg, rgba(254, 2, 102, 0.15) 0%, rgba(254, 2, 102, 0.05) 100%);
+  border: 1px solid rgba(254, 2, 102, 0.2);
+}
+
+.home-image-card-about {
+  background: linear-gradient(135deg, rgba(254, 2, 102, 0.2) 0%, rgba(254, 2, 102, 0.08) 100%);
+  border: 1px solid rgba(254, 2, 102, 0.25);
+}
+
+.home-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.home-image-about {
+  opacity: 0.9;
+}
+
+.home-about-title {
+  margin-bottom: clamp(1.2rem, 3vw, 1.8rem);
+}
+
+.home-about-brand {
+  font-family: Arial;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.home-about-copy-top {
+  margin-bottom: clamp(1rem, 3vw, 1.5rem);
+}
+
+.home-cta-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.home-cta-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.home-cta-title {
+  margin: 0 0 clamp(1.4rem, 4vw, 2rem) 0;
+}
+
+.home-cta-title-inherit {
+  color: inherit;
+}
+
+.home-cta-kicker {
+  font-size: clamp(0.95rem, 2.2vw, 1rem);
+  color: #fff;
+  margin: 0 0 0.8rem 0;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+}
+
+.home-cta-copy {
+  color: #fff;
+  margin: 0 0 clamp(1.5rem, 4vw, 2.5rem) 0;
+  font-size: clamp(0.9rem, 2vw, 0.95rem);
+  line-height: 1.7;
+  letter-spacing: 0.2px;
+}
+
+.home-cta-main {
+  margin-bottom: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+.home-cta-main-icon {
+  font-size: 0.85rem;
+}
+
+.home-cta-contact-text {
+  color: #b0b5c0;
+  margin: 0 0 0.8rem 0;
+  font-size: clamp(0.85rem, 2vw, 0.9rem);
+  letter-spacing: 0.2px;
+}
+
+.home-cta-email {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #fe0266;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: clamp(0.95rem, 2.2vw, 1rem);
+  transition: all 0.3s ease;
+  letter-spacing: 0.2px;
+}
+
+.home-cta-email:hover {
+  color: #ff4d94;
+}
+
+.home-cta-email-icon {
+  font-size: 0.9rem;
+}
+
+/* Home Component Responsive Styles */
 @media (max-width: 768px) {
+  .home-hero {
+    padding: 72px 24px 48px;
+    min-height: auto;
+  }
+
+  .home-hero-title {
+    font-size: clamp(2.4rem, 12vw, 3.2rem);
+    line-height: 1.1;
+    margin-bottom: 0.75rem;
+  }
+
+  .home-hero-tagline {
+    font-size: 28px;
+    line-height: 34px;
+  }
+
+  .home-hero-copy {
+    font-size: 18px;
+    line-height: 1.6;
+  }
+
   .home-services-grid,
   .home-experience-grid,
   .home-about-grid {
-    grid-template-columns: 1fr !important;
-    gap: clamp(1.5rem, 4vw, 2rem) !important;
+    grid-template-columns: 1fr;
+    gap: clamp(1.5rem, 4vw, 2rem);
   }
 }
 
 @media (max-width: 480px) {
-  .home-services-grid {
-    gap: 1.5rem !important;
+  .home-hero {
+    padding: 64px 16px 40px;
   }
-  
+
+  .home-hero-pill {
+    margin-bottom: 1.2rem;
+  }
+
+  .home-hero-title {
+    font-size: clamp(2rem, 11vw, 2.5rem);
+    line-height: 1.12;
+    margin-bottom: 0.6rem;
+  }
+
+  .home-hero-tagline {
+    font-size: clamp(2rem, 10vw, 2.4rem);
+    line-height: 1.15;
+    margin-bottom: 1rem;
+  }
+
+  .home-hero-copy {
+    font-size: 16px;
+    line-height: 1.55;
+  }
+
+  .home-services-grid {
+    gap: 1.5rem;
+  }
+
   .home-experience-grid,
   .home-about-grid {
-    gap: 2rem !important;
+    gap: 2rem;
   }
 }
 

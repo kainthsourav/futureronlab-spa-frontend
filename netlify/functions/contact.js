@@ -36,6 +36,13 @@ function escapeHtml(text) {
 
 function checkRateLimit(identifier) {
   const now = Date.now();
+
+  for (const [key, value] of rateLimitMap.entries()) {
+    if (now > value.resetAt) {
+      rateLimitMap.delete(key);
+    }
+  }
+
   const record = rateLimitMap.get(identifier);
   
   if (!record) {
@@ -56,15 +63,13 @@ function checkRateLimit(identifier) {
   return true;
 }
 
-// Clean up old rate limit entries periodically
-setInterval(() => {
-  const now = Date.now();
-  for (const [key, record] of rateLimitMap.entries()) {
-    if (now > record.resetAt) {
-      rateLimitMap.delete(key);
-    }
-  }
-}, 60000);
+function getClientIp(event) {
+  const headers = event.headers || {};
+  const forwardedFor = headers['x-forwarded-for'] || headers['X-Forwarded-For'] || '';
+  const firstForwardedIp = sanitize(forwardedFor.split(',')[0] || '');
+
+  return firstForwardedIp || sanitize(headers['client-ip'] || headers['Client-Ip'] || '') || 'unknown';
+}
 
 exports.handler = async (event) => {
   if (event.httpMethod !== 'POST') {
@@ -72,7 +77,7 @@ exports.handler = async (event) => {
   }
 
   // Rate limiting
-  const clientIp = event.headers['x-forwarded-for'] || event.headers['client-ip'] || 'unknown';
+  const clientIp = getClientIp(event);
   if (!checkRateLimit(clientIp)) {
     return json(429, { error: 'Too many requests. Please try again later.' });
   }
@@ -135,10 +140,10 @@ exports.handler = async (event) => {
 
   try {
     const { data, error } = await resend.emails.send({
-      from: `${safeName} <${fromEmail}>`,
+      from: fromEmail,
       to: [toEmail],
       subject: `[Website Contact] ${safeSubject} - from ${safeEmail}`,
-      replyTo: email,
+      replyTo: `${safeName} <${email}>`,
       html: `<div style="font-family: Arial, sans-serif; padding: 20px; background: #f5f5f5;">
         <div style="background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
           <h2 style="color: #fe0266; margin-top: 0;">New Contact Form Submission</h2>

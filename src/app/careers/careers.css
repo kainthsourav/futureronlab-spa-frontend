@@ -1,1 +1,133 @@
-/* Careers Component Styles */
+.careers-header {
+	background: linear-gradient(135deg, #0a1628 0%, #051a2e 100%);
+	padding-top: clamp(3rem, 8vw, 5rem);
+}
+
+.careers-title {
+	margin: 0 0 1.5rem 0;
+}
+
+.careers-subtitle {
+	margin: 0;
+	color: #b0b5c0;
+	font-size: clamp(1rem, 2.2vw, 1.1rem);
+	line-height: 1.8;
+}
+
+.careers-section {
+	background: #0a1628;
+}
+
+.careers-section-title {
+	margin: 0 0 3rem 0;
+}
+
+.careers-perks-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: 2.5rem;
+}
+
+.careers-perk-card {
+	text-align: center;
+}
+
+.careers-perk-icon {
+	width: 70px;
+	height: 70px;
+	margin: 0 auto 1.5rem;
+	border-radius: 1rem;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 2rem;
+	color: #fff;
+	background: linear-gradient(135deg, #fe0266 0%, #c70273 100%);
+}
+
+.careers-perk-title {
+	margin: 0 0 0.8rem 0;
+	color: #fff;
+	font-size: 1.3rem;
+	font-weight: 700;
+}
+
+.careers-perk-copy {
+	margin: 0;
+	color: #b0b5c0;
+	line-height: 1.7;
+}
+
+.careers-process-title {
+	margin: 0 0 3rem 0;
+	color: #fff;
+	text-align: center;
+	font-size: clamp(1.9rem, 4.5vw, 2.5rem);
+	font-weight: 700;
+}
+
+.careers-process-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 2.5rem;
+}
+
+.careers-process-step {
+	text-align: center;
+}
+
+.careers-process-number {
+	width: 60px;
+	height: 60px;
+	margin: 0 auto 1rem;
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: #fff;
+	font-size: 1.5rem;
+	font-weight: 800;
+	background: linear-gradient(135deg, #fe0266 0%, #c70273 100%);
+}
+
+.careers-process-step-title {
+	margin: 0 0 0.5rem 0;
+	color: #fff;
+	font-size: 1.1rem;
+	font-weight: 700;
+}
+
+.careers-process-step-copy {
+	margin: 0;
+	color: #b0b5c0;
+	font-size: 0.9rem;
+	line-height: 1.6;
+}
+
+.careers-cta-section {
+	background: linear-gradient(135deg, rgba(254, 2, 102, 0.1) 0%, rgba(254, 2, 102, 0.03) 100%);
+	padding-bottom: clamp(3rem, 8vw, 4rem);
+}
+
+.careers-cta-title {
+	margin: 0 0 1.5rem 0;
+	color: #fff;
+	font-size: clamp(1.9rem, 4.5vw, 2.5rem);
+	font-weight: 800;
+}
+
+.careers-cta-copy {
+	margin: 0 0 2.5rem 0;
+	color: #b0b5c0;
+	font-size: clamp(1rem, 2.2vw, 1.1rem);
+	line-height: 1.8;
+}
+
+.careers-cta-btn {
+	display: inline-block;
+	transition: all 0.3s ease;
+}
+
+.careers-cta-icon {
+	margin-right: 0.5rem;
+}

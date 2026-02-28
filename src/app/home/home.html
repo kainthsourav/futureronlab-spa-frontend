@@ -1,49 +1,49 @@
 <!-- Hero Section -->
-<section style="display: flex; width: 100%; min-height: 461.333px; padding: 96px 64px 64px 64px; box-sizing: border-box; flex-direction: column; align-items: stretch; background-image: linear-gradient(180deg, rgba(10, 10, 15, 0.16) 0%, rgba(15, 15, 26, 0.22) 100%), url('/assets/ImageWithFallback.png'); background-size: cover; background-position: center; background-repeat: no-repeat; text-align: center; position: relative; overflow: hidden;">
+<section class="home-hero">
   <!-- Animated Background Mesh -->
-  <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; opacity: 0.15; background: radial-gradient(at 0% 0%, rgba(254, 2, 102, 0.2) 0px, transparent 50%), radial-gradient(at 100% 0%, rgba(0, 212, 255, 0.15) 0px, transparent 50%), radial-gradient(at 100% 100%, rgba(157, 78, 221, 0.15) 0px, transparent 50%); background-size: 200% 200%; animation: gradientFlow 15s ease infinite; z-index: 0;"></div>
-  <div style="max-width: 900px; margin: 0 auto; position: relative; z-index: 1;">
-    <div class="badge-animated frl-intro-pill frl-intro-pill-hero" style="animation: slideInUp 0.6s ease-out;">
-      <i class="bi bi-lightning-charge" style="font-size: 0.8rem; animation: bounce 2s infinite;"></i> Innovation Meets Excellence
+  <div class="home-hero-mesh"></div>
+  <div class="frl-container-900 home-hero-content">
+    <div class="badge-animated frl-intro-pill frl-intro-pill-hero home-hero-pill">
+      <i class="bi bi-lightning-charge home-hero-pill-icon"></i> Innovation Meets Excellence
     </div>
-    <h1 style="text-align: center; font-family: Arial; font-size: clamp(3rem, 11vw, 96px); font-style: normal; font-weight: 700; line-height: clamp(3.5rem, 13vw, 120px); background: linear-gradient(96deg, #860284 9.6%, #FF0266 50.12%, #FF0266 90.63%); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin: 0 0 1rem 0; animation: slideInUp 0.6s ease-out 0.1s both;">
+    <h1 class="home-hero-title">
       Futuron Labs
     </h1>
-    <p style="color: #FFF; text-align: center; font-family: Arial; font-size: 36px; font-style: normal; font-weight: 700; line-height: 40px; letter-spacing: 0.9px; margin: 0 0 1.5rem 0; animation: slideInUp 0.6s ease-out 0.2s both;">Future. Built. Today.</p>
-    <p style="color: #FFF; text-align: center; font-family: Arial; font-size: 20px; font-style: normal; font-weight: 400; line-height: 28px; max-width: 700px; margin: 0 auto 0.8rem; animation: slideInUp 0.6s ease-out 0.3s both;">
+    <p class="home-hero-tagline">Future. Built. Today.</p>
+    <p class="home-hero-copy home-hero-copy-top">
       We build secure, scalable, and beautifully designed digital products that help businesses move faster and smarter.
     </p>
-    <p style="color: #FFF; text-align: center; font-family: Arial; font-size: 20px; font-style: normal; font-weight: 400; line-height: 28px; max-width: 700px; margin: 0 auto 2rem; animation: slideInUp 0.6s ease-out 0.4s both;">
+    <p class="home-hero-copy home-hero-copy-bottom">
       From mobile apps to enterprise-grade web platforms, Futuron Labs turns ideas into future-ready technology.
     </p>
-    <a routerLink="/contact" class="cta-btn frl-cta-pill" style="max-width: 100%; animation: slideInUp 0.6s ease-out 0.5s both;">
-      <span style="position: relative; z-index: 1; color: #FFF;">Get a Free Consultation <i class="bi bi-arrow-right" style="font-size: 0.85rem;"></i></span>
+    <a routerLink="/contact" class="cta-btn frl-cta-pill home-hero-cta">
+      <span class="home-hero-cta-text">Get a Free Consultation <i class="bi bi-arrow-right home-hero-cta-icon"></i></span>
     </a>
   </div>
 </section>
 
 <!-- What We Do Section -->
-<section class="frl-section frl-section-top-border frl-section-center" style="background: #0a1628;">
+<section class="frl-section frl-section-top-border frl-section-center home-what-section">
   <div class="frl-container-1000">
     <div class="frl-intro-pill frl-intro-pill-section">
-      <i class="bi bi-code-slash" style="font-size: 0.9rem;"></i> What We Do
+      <i class="bi bi-code-slash home-what-icon"></i> What We Do
     </div>
 
-    <h2 class="frl-title-gradient-xl" style="margin: 0 0 1.5rem 0;">
+    <h2 class="frl-title-gradient-xl home-what-title">
       Building Secure, Scalable Digital Products
     </h2>
 
-    <p style="font-size: clamp(0.95rem, 2.2vw, 1rem); color: #FFFFFF; line-height: 1.8; max-width: 750px; margin: 0 auto 0.8rem; letter-spacing: 0.2px;">
+    <p class="home-what-copy home-what-copy-main">
       We design and develop high-quality mobile applications, websites, and digital experiences—powered by clean architecture, modern technology, and a security-first mindset.
     </p>
-    <p style="color: #AD87FF; text-align: center; font-family: Arial; font-size: 18px; font-style: normal; font-weight: 400; line-height: 28px;">Our solutions are crafted to perform today and scale for tomorrow.</p>
+    <p class="home-what-copy home-what-copy-accent">Our solutions are crafted to perform today and scale for tomorrow.</p>
   </div>
 </section>
 
 <!-- Core Services Section -->
-<section class="frl-section" style="background: #0a1628;">
+<section class="frl-section home-services-section">
   <div class="frl-container-1400">
-    <h2 class="frl-title-gradient-xl" style="margin: 0 0 clamp(2rem, 6vw, 4rem) 0;">Our Core Services</h2>
+    <h2 class="frl-title-gradient-xl home-services-title">Our Core Services</h2>
 
     <div class="frl-grid-2">
       <!-- Mobile App Development -->
@@ -109,9 +109,9 @@
 </section>
 
 <!-- Why Choose Futuron Labs Section -->
-<section class="frl-section frl-section-top-border frl-section-center" style="background: #1a2332;">
+<section class="frl-section frl-section-top-border frl-section-center home-benefits-section">
   <div class="frl-container-1200">
-    <h2 class="frl-title-gradient-xl" style="margin: 0 0 clamp(2rem, 6vw, 4rem) 0;">
+    <h2 class="frl-title-gradient-xl home-benefits-title">
       Why Choose Futuron Labs
     </h2>
 
@@ -159,22 +159,22 @@
       </div>
     </div>
 
-    <p style="font-size: clamp(1rem, 2.5vw, 1.1rem); color: #AD87FF; font-weight: 600; margin-top: clamp(2rem, 5vw, 3.5rem); letter-spacing: 0.3px;">
-      We don't just build software — we build <span style="font-weight: 700;">long-term digital value.</span>
+    <p class="home-benefits-note">
+      We don't just build software — we build <span class="home-benefits-note-strong">long-term digital value.</span>
     </p>
   </div>
 </section>
 
 <!-- Our Experience Section -->
-<section class="frl-section frl-section-top-border" style="background: #0a1628;">
-  <div class="frl-container-1300 home-experience-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 4rem; align-items: center;">
+<section class="frl-section frl-section-top-border home-experience-section">
+  <div class="frl-container-1300 home-experience-grid">
     <div>
-      <h2 style="font-size: clamp(1.8rem, 5vw, 2.8rem); font-weight: 800; margin: 0 0 clamp(1.5rem, 4vw, 2rem) 0; line-height: 1.2; letter-spacing: -0.02em; text-align: left; background: linear-gradient(96deg, #860284 9.6%, #FF0266 50.12%, #FF0266 90.63%); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Our Experience</h2>
-      <p style="color: #FFFFFF; margin: 0 0 clamp(1.5rem, 4vw, 2rem) 0; font-size: clamp(0.95rem, 2.2vw, 1rem); line-height: 1.8; letter-spacing: 0.2px; text-align: left;">We've worked across industries and product scales, including:</p>
+      <h2 class="home-split-title">Our Experience</h2>
+      <p class="home-split-copy home-experience-copy">We've worked across industries and product scales, including:</p>
 
-      <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 1.2rem;">
-        <li style="display: flex; gap: 1rem; align-items: flex-start; text-align: left;">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" style="flex-shrink: 0; margin-top: 0.1rem;">
+      <ul class="home-checklist">
+        <li class="home-checklist-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" class="home-checklist-icon">
             <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="url(#paint0_large_scale_consumer)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
             <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="white" stroke-opacity="0.1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
             <path d="M9 12L11 14L15 10" stroke="url(#paint1_large_scale_consumer)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -192,10 +192,10 @@
               </linearGradient>
             </defs>
           </svg>
-          <span style="color: #FFFFFF; font-weight: 500; line-height: 1.6; font-size: clamp(0.9rem, 2.2vw, 0.95rem);">Large-scale consumer applications</span>
+          <span class="home-checklist-text">Large-scale consumer applications</span>
         </li>
-        <li style="display: flex; gap: 1rem; align-items: flex-start; text-align: left;">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" style="flex-shrink: 0; margin-top: 0.1rem;">
+        <li class="home-checklist-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" class="home-checklist-icon">
             <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="url(#paint0_fintech)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
             <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="white" stroke-opacity="0.1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
             <path d="M9 12L11 14L15 10" stroke="url(#paint1_fintech)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -213,10 +213,10 @@
               </linearGradient>
             </defs>
           </svg>
-          <span style="color: #FFFFFF; font-weight: 500; line-height: 1.6; font-size: clamp(0.9rem, 2.2vw, 0.95rem);">Fintech & payment platforms</span>
+          <span class="home-checklist-text">Fintech & payment platforms</span>
         </li>
-        <li style="display: flex; gap: 1rem; align-items: flex-start; text-align: left;">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" style="flex-shrink: 0; margin-top: 0.1rem;">
+        <li class="home-checklist-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" class="home-checklist-icon">
             <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="url(#paint0_city_guides)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
             <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="white" stroke-opacity="0.1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
             <path d="M9 12L11 14L15 10" stroke="url(#paint1_city_guides)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -234,36 +234,36 @@
               </linearGradient>
             </defs>
           </svg>
-          <span style="color: #FFFFFF; font-weight: 500; line-height: 1.6; font-size: clamp(0.9rem, 2.2vw, 0.95rem);">City guides and content-driven platforms</span>
+          <span class="home-checklist-text">City guides and content-driven platforms</span>
         </li>
       </ul>
 
-      <p style="color: #FFFFFF; font-style: italic; margin-top: clamp(1.5rem, 4vw, 2.5rem); font-size: clamp(0.85rem, 2vw, 0.9rem); letter-spacing: 0.2px; text-align: left;">Detailed case studies available on request.</p>
+      <p class="home-experience-note">Detailed case studies available on request.</p>
     </div>
 
-    <div style="background: linear-gradient(135deg, rgba(254, 2, 102, 0.15) 0%, rgba(254, 2, 102, 0.05) 100%); border: 1px solid rgba(254, 2, 102, 0.2); border-radius: 1.2rem; height: 320px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;">
-      <img src="../assets/pic2.jpeg" alt="Experience" style="width: 100%; height: 100%; object-fit: cover; object-position: center;" />
+    <div class="home-image-card home-image-card-experience">
+      <img src="../assets/pic2.jpeg" alt="Experience" class="home-image" />
     </div>
   </div>
 </section>
 
 <!-- About Section -->
-<section class="frl-section frl-section-top-border" style="background: #1a2332;">
-  <div class="frl-container-1300 home-about-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 4rem; align-items: center;">
-    <div style="background: linear-gradient(135deg, rgba(254, 2, 102, 0.2) 0%, rgba(254, 2, 102, 0.08) 100%); border: 1px solid rgba(254, 2, 102, 0.25); border-radius: 1.2rem; height: 320px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;">
-      <img src="../assets/pic1.jpeg" alt="About Futuron Labs" style="width: 100%; height: 100%; object-fit: cover; object-position: center; opacity: 0.9;" />
+<section class="frl-section frl-section-top-border home-about-section">
+  <div class="frl-container-1300 home-about-grid">
+    <div class="home-image-card home-image-card-about">
+      <img src="../assets/pic1.jpeg" alt="About Futuron Labs" class="home-image home-image-about" />
     </div>
 
     <div>
-      <h2 style="font-size: clamp(1.8rem, 5vw, 2.8rem); font-weight: 800; margin: 0 0 clamp(1.2rem, 3vw, 1.8rem) 0; line-height: 1.2; letter-spacing: -0.02em; text-align: left; background: linear-gradient(96deg, #860284 9.6%, #FF0266 50.12%, #FF0266 90.63%); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
-        About <span style="font-family: Arial; font-style: normal; font-weight: 700;">Futuron Labs</span>
+      <h2 class="home-split-title home-about-title">
+        About <span class="home-about-brand">Futuron Labs</span>
       </h2>
 
-      <p style="color: #FFFFFF; margin: 0 0 clamp(1rem, 3vw, 1.5rem) 0; font-size: clamp(0.95rem, 2.2vw, 1rem); line-height: 1.8; letter-spacing: 0.2px; text-align: left;">
+      <p class="home-split-copy home-about-copy home-about-copy-top">
         Futuron Labs is a technology services company focused on building reliable, secure, and high-performing digital products.
       </p>
 
-      <p style="color: #FFFFFF; margin: 0; font-size: clamp(0.95rem, 2.2vw, 1rem); line-height: 1.8; letter-spacing: 0.2px; text-align: left;">
+      <p class="home-split-copy home-about-copy">
         Our experience spans early-stage startups to large-scale production systems used by millions of users. We partner closely with our clients to deliver technology that's efficient, resilient, and future-proof.
       </p>
     </div>
@@ -271,22 +271,22 @@
 </section>
 
 <!-- CTA Section -->
-<section class="frl-section frl-section-top-border frl-section-center frl-section-bottom-lg" style="background: #0a1628; position: relative; overflow: hidden;">
-  <div class="frl-container-800" style="position: relative; z-index: 1;">
-    <h2 class="frl-title-gradient-xl frl-home-cta-title" style="margin: 0 0 clamp(1.4rem, 4vw, 2rem) 0;">
-      Let's Build the <span style="color: inherit;">Future Together</span>
+<section class="frl-section frl-section-top-border frl-section-center frl-section-bottom-lg home-cta-section">
+  <div class="frl-container-800 home-cta-inner">
+    <h2 class="frl-title-gradient-xl frl-home-cta-title home-cta-title">
+      Let's Build the <span class="home-cta-title-inherit">Future Together</span>
     </h2>
 
-    <p style="font-size: clamp(0.95rem, 2.2vw, 1rem); color: #FFFFFF; margin: 0 0 0.8rem 0; font-weight: 500; letter-spacing: 0.2px;">Have a project in mind?</p>
-    <p style="color: #FFFFFF; margin: 0 0 clamp(1.5rem, 4vw, 2.5rem) 0; font-size: clamp(0.9rem, 2vw, 0.95rem); line-height: 1.7; letter-spacing: 0.2px;">Let's turn your idea into a powerful digital product.</p>
+    <p class="home-cta-kicker">Have a project in mind?</p>
+    <p class="home-cta-copy">Let's turn your idea into a powerful digital product.</p>
 
-    <a href="/contact" class="frl-cta-pill" style="margin-bottom: clamp(1.5rem, 4vw, 2.5rem);">
-      Get a Free Consultation <i class="bi bi-arrow-right" style="font-size: 0.85rem;"></i>
+    <a routerLink="/contact" class="frl-cta-pill home-cta-main">
+      Get a Free Consultation <i class="bi bi-arrow-right home-cta-main-icon"></i>
     </a>
 
-    <p style="color: #b0b5c0; margin: 0 0 0.8rem 0; font-size: clamp(0.85rem, 2vw, 0.9rem); letter-spacing: 0.2px;">Or reach us directly at</p>
-    <a href="mailto:contact@futuronlabs.com" style="display: inline-flex; align-items: center; gap: 0.5rem; color: #fe0266; text-decoration: none; font-weight: 700; font-size: clamp(0.95rem, 2.2vw, 1rem); transition: all 0.3s ease; letter-spacing: 0.2px;">
-      <i class="bi bi-envelope-fill" style="font-size: 0.9rem;"></i> contact@futuronlabs.com
+    <p class="home-cta-contact-text">Or reach us directly at</p>
+    <a href="mailto:contact@futuronlabs.com" class="home-cta-email">
+      <i class="bi bi-envelope-fill home-cta-email-icon"></i> contact@futuronlabs.com
     </a>
   </div>
 </section>

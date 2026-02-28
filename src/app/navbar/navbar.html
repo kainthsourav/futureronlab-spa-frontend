@@ -2,7 +2,7 @@
   <div class="navbar-container">
     <!-- Logo Icon with Text -->
     <a routerLink="/" class="navbar-logo">
-      <img src="/logos/SVG/Futuron-Logo-Horizontal-Text-WHITE.svg" alt="Futuron Labs" style="height: 50px;" />
+      <img src="/logos/SVG/Futuron-Logo-Horizontal-Text-WHITE.svg" alt="Futuron Labs" class="navbar-logo-img" />
     </a>
 
     <!-- Desktop Navigation Menu -->
@@ -15,15 +15,22 @@
     </ul>
 
     <!-- Hamburger Button -->
-    <button class="hamburger-btn" (click)="toggleMenu()" aria-label="Toggle menu">
+    <button
+      class="hamburger-btn"
+      (click)="toggleMenu()"
+      aria-label="Toggle menu"
+      [attr.aria-expanded]="isMenuOpen"
+      aria-controls="mobile-menu"
+      type="button"
+    >
       <i class="bi bi-list"></i>
     </button>
   </div>
 
   <!-- Mobile Navigation Menu -->
-  <div class="mobile-menu" [ngClass]="{'open': isMenuOpen}">
+  <div id="mobile-menu" class="mobile-menu" [ngClass]="{'open': isMenuOpen}">
     <div class="mobile-menu-header">
-      <img src="/logos/SVG/Futuron-Icon-COLOR.svg" alt="Futuron Labs" style="height: 40px; width: 40px;" />
+      <img src="/logos/SVG/Futuron-Icon-COLOR.svg" alt="Futuron Labs" class="mobile-menu-logo" />
     </div>
     <ul>
       <li><a routerLink="/services" (click)="closeMenu()">Services</a></li>

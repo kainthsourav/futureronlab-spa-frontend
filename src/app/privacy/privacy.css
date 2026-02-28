@@ -1,1 +1,102 @@
-/* Privacy Component Styles */
+.legal-header {
+	background: linear-gradient(135deg, #0a1628 0%, #051a2e 100%);
+	padding-top: clamp(3rem, 8vw, 5rem);
+}
+
+.legal-title {
+	margin: 0 0 1.5rem 0;
+}
+
+.legal-updated {
+	margin: 0;
+	color: #b0b5c0;
+	font-size: clamp(1rem, 2.5vw, 1.1rem);
+	line-height: 1.8;
+}
+
+.legal-section {
+	background: #0a1628;
+	padding-bottom: clamp(3rem, 8vw, 5rem);
+}
+
+.legal-content {
+	color: #fff;
+}
+
+.legal-block {
+	margin-bottom: 3rem;
+}
+
+.legal-h2 {
+	margin: 0 0 1.5rem 0;
+	color: #fff;
+	font-size: clamp(1.5rem, 4vw, 2rem);
+	font-weight: 700;
+}
+
+.legal-h3 {
+	margin: 0 0 1rem 0;
+	color: #fe0266;
+	font-size: clamp(1.15rem, 3vw, 1.4rem);
+	font-weight: 600;
+}
+
+.legal-p {
+	margin: 0;
+	color: #fff;
+	line-height: 1.8;
+}
+
+.legal-p-intro {
+	font-size: 1.05rem;
+}
+
+.legal-p-gap-sm {
+	margin-bottom: 1rem;
+}
+
+.legal-p-gap-md {
+	margin-bottom: 1.5rem;
+}
+
+.legal-list {
+	margin: 0 0 1.5rem 1.5rem;
+	padding: 0;
+	list-style: disc;
+	color: #fff;
+	line-height: 1.8;
+}
+
+.legal-list-gap-md {
+	margin-bottom: 1.5rem;
+}
+
+.legal-contact-card {
+	background: linear-gradient(135deg, rgba(254, 2, 102, 0.08) 0%, rgba(254, 2, 102, 0.02) 100%);
+	border: 1px solid rgba(254, 2, 102, 0.2);
+	border-radius: 1.2rem;
+	padding: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+.legal-contact-meta {
+	color: #fff;
+	line-height: 1.8;
+}
+
+.legal-contact-row {
+	margin: 0;
+}
+
+.legal-contact-row + .legal-contact-row {
+	margin-top: 0.5rem;
+}
+
+.legal-strong {
+	color: #fff;
+}
+
+.legal-link {
+	color: #fe0266;
+	text-decoration: none;
+	font-weight: 600;
+}

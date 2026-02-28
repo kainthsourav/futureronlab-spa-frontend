@@ -1,0 +1,20 @@
+.services-header {
+	background: #0a1628;
+	padding-top: clamp(3rem, 8vw, 5rem);
+}
+
+.services-title {
+	margin: 0 0 1.5rem 0;
+}
+
+.services-subtitle {
+	margin: 0;
+	font-size: clamp(1rem, 2vw, 1.1rem);
+	color: #ad87ff;
+	line-height: 1.8;
+}
+
+.services-grid-section {
+	background: #0a1628;
+	padding-bottom: clamp(3rem, 8vw, 4.5rem);
+}

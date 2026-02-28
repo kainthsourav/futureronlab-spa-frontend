@@ -1,48 +1,48 @@
-<footer class="frl-section frl-section-top-border" style="background: #0a1628; padding-top: 3rem; padding-bottom: 1.5rem;">
+<footer class="frl-section frl-section-top-border footer-root">
   <div class="frl-container-1400">
     <!-- Footer Grid -->
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-bottom: 2rem;">
+    <div class="footer-grid">
       
       <!-- Brand & About -->
       <div>
-        <a [routerLink]="['/']" style="display: block; margin-bottom: 1.5rem; text-decoration: none;">
-          <img src="/logos/SVG/Futuron-Logo-Horizontal-Text-WHITE.svg" alt="Futuron Labs" style="height: 40px; display: block;" />
+        <a [routerLink]="['/']" class="footer-brand-link">
+          <img src="/logos/SVG/Futuron-Logo-Horizontal-Text-WHITE.svg" alt="Futuron Labs" class="footer-brand-logo" />
         </a>
-        <p style="color: #FFFFFF; font-size: 0.95rem; line-height: 1.7;">Building secure, scalable digital products that transform businesses and empower futures.</p>
+        <p class="footer-brand-copy">Building secure, scalable digital products that transform businesses and empower futures.</p>
       </div>
 
       <!-- Quick Links -->
       <div>
-        <h4 style="color: white; font-size: 1.05rem; font-weight: 700; margin: 0 0 1.2rem 0;">Services</h4>
-        <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.7rem;">
-          <li style="color: #FFFFFF; font-size: 0.95rem;">Mobile Development</li>
-          <li style="color: #FFFFFF; font-size: 0.95rem;">Web Development</li>
-          <li style="color: #FFFFFF; font-size: 0.95rem;">Security</li>
-          <li style="color: #FFFFFF; font-size: 0.95rem;">Design</li>
+        <h4 class="footer-col-title">Services</h4>
+        <ul class="footer-list">
+          <li class="footer-list-item">Mobile Development</li>
+          <li class="footer-list-item">Web Development</li>
+          <li class="footer-list-item">Security</li>
+          <li class="footer-list-item">Design</li>
         </ul>
       </div>
 
       <!-- Company -->
       <div>
-        <h4 style="color: white; font-size: 1.05rem; font-weight: 700; margin: 0 0 1.2rem 0;">Company</h4>
-        <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.7rem;">
-          <li><a [routerLink]="['/about']" style="color: #FFFFFF; text-decoration: none; transition: color 0.3s ease; font-size: 0.95rem;">About Us</a></li>
-          <li><a [routerLink]="['/careers']" style="color: #FFFFFF; text-decoration: none; transition: color 0.3s ease; font-size: 0.95rem;">Careers</a></li>
-          <li><a [routerLink]="['/contact']" style="color: #FFFFFF; text-decoration: none; transition: color 0.3s ease; font-size: 0.95rem;">Contact</a></li>
+        <h4 class="footer-col-title">Company</h4>
+        <ul class="footer-list">
+          <li><a [routerLink]="['/about']" class="footer-link">About Us</a></li>
+          <li><a [routerLink]="['/careers']" class="footer-link">Careers</a></li>
+          <li><a [routerLink]="['/contact']" class="footer-link">Contact</a></li>
         </ul>
       </div>
 
       <!-- Contact -->
       <div>
-        <h4 style="color: white; font-size: 1.05rem; font-weight: 700; margin: 0 0 1.2rem 0;">Contact</h4>
-        <div style="display: flex; flex-direction: column; gap: 1rem; font-size: 0.95rem;">
+        <h4 class="footer-col-title">Contact</h4>
+        <div class="footer-contact-meta">
           <div>
-            <p style="color: #b0b5c0; margin: 0 0 0.4rem 0; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600; color: #fe0266;">Email</p>
-            <a href="mailto:contact@futuronlabs.com" style="color: #FFFFFF; text-decoration: none; transition: color 0.3s ease; font-size: 0.95rem; word-break: break-word;">contact@futuronlabs.com</a>
+            <p class="footer-meta-label">Email</p>
+            <a href="mailto:contact@futuronlabs.com" class="footer-link footer-email">contact@futuronlabs.com</a>
           </div>
           <div>
-            <p style="color: #b0b5c0; margin: 0 0 0.4rem 0; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600; color: #fe0266;">Location</p>
-            <p style="color: #b0b5c0; margin: 0; font-size: 0.95rem;">Ontario, Canada</p>
+            <p class="footer-meta-label">Location</p>
+            <p class="footer-meta-copy">Ontario, Canada</p>
           </div>
         </div>
       </div>
@@ -55,26 +55,26 @@
             <p class="contact-window__title">Get in touch</p>
             <p class="contact-window__text">Email: contact@futuronlabs.com</p>
           </div>
-          <a href="#" (click)="closeContactNotification($event)" class="contact-window__close">Close</a>
+          <button type="button" (click)="closeContactNotification()" class="contact-window__close">Close</button>
         </div>
       </div>
     }
 
     <!-- Social Links -->
-    <div style="border-top: 1px solid rgba(254, 2, 102, 0.15); padding-top: 1.5rem; margin-bottom: 1.5rem;">
-      <div style="display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; justify-content: center;">
-        <span style="color: #fe0266; font-weight: 600; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.5px; width: 100%; text-align: center; margin-bottom: 0.5rem;">Follow Us</span>
-        <div style="display: flex; gap: 1rem; justify-content: center;">
-          <a href="#" style="width: 44px; height: 44px; background: rgba(254, 2, 102, 0.15); border: 1px solid rgba(254, 2, 102, 0.3); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fe0266; text-decoration: none; transition: all 0.3s ease; font-size: 1.1rem;" title="LinkedIn">
+    <div class="footer-social-wrap">
+      <div class="footer-social-row">
+        <span class="footer-social-title">Follow Us</span>
+        <div class="footer-social-icons">
+          <a href="#" class="footer-social-link" title="LinkedIn" aria-label="LinkedIn">
             <i class="bi bi-linkedin"></i>
           </a>
-          <a href="#" style="width: 44px; height: 44px; background: rgba(254, 2, 102, 0.15); border: 1px solid rgba(254, 2, 102, 0.3); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fe0266; text-decoration: none; transition: all 0.3s ease; font-size: 1.1rem;" title="Twitter">
+          <a href="#" class="footer-social-link" title="Twitter" aria-label="Twitter">
             <i class="bi bi-twitter-x"></i>
           </a>
-          <a href="#" style="width: 44px; height: 44px; background: rgba(254, 2, 102, 0.15); border: 1px solid rgba(254, 2, 102, 0.3); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fe0266; text-decoration: none; transition: all 0.3s ease; font-size: 1.1rem;" title="GitHub">
+          <a href="#" class="footer-social-link" title="GitHub" aria-label="GitHub">
             <i class="bi bi-github"></i>
           </a>
-          <a href="#" style="width: 44px; height: 44px; background: rgba(254, 2, 102, 0.15); border: 1px solid rgba(254, 2, 102, 0.3); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fe0266; text-decoration: none; transition: all 0.3s ease; font-size: 1.1rem;" title="Instagram">
+          <a href="#" class="footer-social-link" title="Instagram" aria-label="Instagram">
             <i class="bi bi-instagram"></i>
           </a>
         </div>
@@ -82,19 +82,19 @@
     </div>
 
     <!-- Footer Bottom -->
-    <div class="footer-bottom" style="border-top: 1px solid rgba(254, 2, 102, 0.15); padding-top: 1.5rem; display: flex; flex-direction: column; gap: 1.5rem; align-items: center; text-align: center;">
-      <div style="color: #FFFFFF; font-size: 0.9rem;">
+    <div class="footer-bottom">
+      <div class="footer-copyright">
         © 2026 Futuron Labs. All rights reserved.
       </div>
       
-      <div style="color: white; font-size: 1rem; font-weight: 600;">
+      <div class="footer-tagline">
         Future. Built. Today.
       </div>
 
-      <div style="display: flex; gap: 1.5rem; justify-content: center; font-size: 0.9rem; flex-wrap: wrap;">
-        <a [routerLink]="['/privacy']" style="color: #FFFFFF; text-decoration: none; transition: color 0.3s ease;">Privacy Policy</a>
-        <a [routerLink]="['/terms']" style="color: #FFFFFF; text-decoration: none; transition: color 0.3s ease;">Terms</a>
-        <a [routerLink]="['/contact']" style="color: #FFFFFF; text-decoration: none; transition: color 0.3s ease;">Contact</a>
+      <div class="footer-bottom-links">
+        <a [routerLink]="['/privacy']" class="footer-link">Privacy Policy</a>
+        <a [routerLink]="['/terms']" class="footer-link">Terms</a>
+        <a [routerLink]="['/contact']" class="footer-link">Contact</a>
       </div>
     </div>
   </div>

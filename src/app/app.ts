@@ -1,7 +1,7 @@
-import { Component, signal, ChangeDetectionStrategy } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { Navbar } from './navbar/navbar';
-import {Footer } from './footer/footer';
+import { Footer } from './footer/footer';
 
 @Component({
   selector: 'app-root',
@@ -12,5 +12,4 @@ import {Footer } from './footer/footer';
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class App {
-  protected readonly title = signal('FutureRon Labs');
 }

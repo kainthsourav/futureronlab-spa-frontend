@@ -12,13 +12,7 @@ import { RouterLink } from '@angular/router';
 export class Footer {
   protected readonly isContactWindowOpen = signal(false);
 
-  showContactNotification(event: PointerEvent): void {
-    event.preventDefault();
-    this.isContactWindowOpen.set(true);
-  }
-
-  closeContactNotification(event: PointerEvent): void {
-    event.preventDefault();
+  closeContactNotification(): void {
     this.isContactWindowOpen.set(false);
   }
 

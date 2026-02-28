@@ -1,1 +1,53 @@
-/* Why Us Component Styles */
+.whyus-header {
+	background: linear-gradient(135deg, #0a1628 0%, #051a2e 100%);
+	padding-top: clamp(3rem, 8vw, 5rem);
+}
+
+.whyus-title {
+	margin: 0 0 1rem 0;
+}
+
+.whyus-diff-section {
+	background: #0a1628;
+}
+
+.whyus-stats-section {
+	background: linear-gradient(135deg, rgba(254, 2, 102, 0.1) 0%, rgba(254, 2, 102, 0.03) 100%);
+}
+
+.whyus-stats-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 3rem;
+	text-align: center;
+}
+
+.whyus-stat-value {
+	margin-bottom: 0.5rem;
+	color: #fe0266;
+	font-size: clamp(2.2rem, 6vw, 3rem);
+	font-weight: 800;
+}
+
+.whyus-stat-label {
+	color: #b0b5c0;
+	font-size: clamp(1rem, 2.2vw, 1.1rem);
+}
+
+.whyus-cta-section {
+	background: #0a1628;
+	padding-bottom: 4rem;
+}
+
+.whyus-cta-title {
+	margin: 0 0 1.5rem 0;
+}
+
+.whyus-cta-btn {
+	display: inline-block;
+	transition: all 0.3s ease;
+}
+
+.whyus-cta-icon {
+	margin-right: 0.5rem;
+}
