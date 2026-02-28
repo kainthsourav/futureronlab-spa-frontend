@@ -175,6 +175,75 @@ footer[style*="background:#0a1628"] {
   margin-bottom: 2.5rem;
 }
 
+.frl-home-cta-title {
+  text-wrap: balance;
+  white-space: normal;
+}
+
+.frl-cta-pill {
+  border-radius: 22369600px;
+  background: linear-gradient(96deg, #330299 9.6%, #FF0266 90.63%);
+  display: inline-flex;
+  padding: 19px 40px 21px 34px;
+  align-items: center;
+  gap: 1.292px;
+  color: #FFF;
+  text-align: center;
+  font-family: Arial;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 28px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: none;
+  box-shadow: 0 12px 35px rgba(51, 2, 153, 0.35);
+  cursor: pointer;
+}
+
+.frl-tech-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 2.5rem;
+}
+
+.frl-tech-col {
+  text-align: left;
+}
+
+.frl-tech-heading {
+  color: #fe0266;
+  font-size: clamp(1.05rem, 2.5vw, 1.15rem);
+  font-weight: 700;
+  margin: 0 0 1.5rem 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.frl-tech-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.frl-tech-item {
+  color: #b0b5c0;
+  padding-left: 2rem;
+  position: relative;
+  font-size: clamp(0.95rem, 2.2vw, 1rem);
+}
+
+.frl-tech-check {
+  position: absolute;
+  left: 0;
+  top: 0.02rem;
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
 .frl-grid-2 {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -310,6 +379,54 @@ footer[style*="background:#0a1628"] {
   color: #b0b5c0;
   line-height: 1.7;
   margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .frl-grid-2 {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .frl-diff-grid {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .frl-service-card,
+  .frl-diff-card {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .frl-grid-2,
+  .frl-benefit-grid,
+  .frl-diff-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .frl-service-card,
+  .frl-diff-card,
+  .frl-benefit-card {
+    padding: 1.25rem;
+  }
+
+  .frl-service-icon,
+  .frl-diff-icon {
+    width: 52px;
+    height: 52px;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .frl-cta-pill {
+    width: auto !important;
+    max-width: 100%;
+    justify-content: center;
+    padding: 0.65rem 1.05rem !important;
+    font-size: 15px !important;
+    line-height: 1.2 !important;
+  }
 }
 
 /* ===== TYPOGRAPHY ===== */
@@ -1026,11 +1143,8 @@ a[href="#main"]:focus {
   }
 
   /* Sections padding */
-  section {
-    padding: 3rem 1.5rem !important;
-  }
-
-  section[style*="padding: clamp"] {
+  .frl-section,
+  .section {
     padding: 3rem 1.5rem !important;
   }
 
@@ -1066,15 +1180,6 @@ a[href="#main"]:focus {
     gap: 1.5rem !important;
   }
 
-  /* Navbar */
-  nav ul {
-    gap: 1.5rem !important;
-  }
-
-  [style*="padding: 1rem 2rem; position: sticky"] {
-    padding: 0.75rem 1.5rem !important;
-  }
-
   footer {
     padding: 2rem 1rem !important;
   }
@@ -1100,6 +1205,7 @@ a[href="#main"]:focus {
 
   h2 {
     font-size: 1.4rem !important;
+    line-height: 1.25 !important;
   }
 
   /* Hero section */
@@ -1117,11 +1223,8 @@ a[href="#main"]:focus {
   }
 
   /* Sections */
-  section {
-    padding: 2rem 1rem !important;
-  }
-
-  section[style*="padding: clamp"] {
+  .frl-section,
+  .section {
     padding: 2rem 1rem !important;
   }
 
@@ -1136,31 +1239,6 @@ a[href="#main"]:focus {
   [style*="padding: 2rem"] {
     padding: 0.75rem !important;
   }
-
-  /* Navigation */
-  nav {
-    padding: 0.75rem !important;
-  }
-
-  /* Desktop nav menu hidden on mobile */
-  nav ul[style*="display: flex; gap: 2.5rem"] {
-    display: none !important;
-  }
-
-  /* Hamburger button visible on mobile */
-  nav button[aria-label="Toggle menu"] {
-    display: flex !important;
-  }
-
-  /* Mobile menu visible when open */
-  nav div[style*="flex-direction: column; gap: 1rem"] {
-    display: flex !important;
-  }
-
-  nav li {
-    font-size: 0.8rem !important;
-  }
-
 
   /* Grid to single column */
   [style*="grid-template-columns: 1fr 1fr; gap"] {
@@ -1219,41 +1297,87 @@ a[href="#main"]:focus {
     height: 45px !important;
   }
 
-  /* Text reduction */
-  [style*="font-size: 1.1rem"] {
-    font-size: 0.95rem !important;
-  }
-
-  [style*="font-size: 1rem"] {
-    font-size: 0.9rem !important;
-  }
-
-  [style*="font-size: 0.95rem"] {
-    font-size: 0.85rem !important;
-  }
-
   /* Badge sizing */
   [style*="padding: 0.6rem 1.5rem"] {
     padding: 0.4rem 1rem !important;
     font-size: 0.75rem !important;
   }
 
+  .cta-btn,
+  .frl-cta-pill {
+    width: auto !important;
+    max-width: 100%;
+    justify-content: center;
+    padding: 0.65rem 1.05rem !important;
+    font-size: 15px !important;
+    line-height: 1.2 !important;
+  }
+
   /* Readability */
-  p, span, a {
+  p {
     line-height: 1.6 !important;
   }
 }
 
-/* Tablets (768px and below) */
-@media (max-width: 768px) {
-  /* Desktop nav menu hidden on tablet */
-  nav ul[style*="display: flex; gap: 2.5rem"] {
-    display: none !important;
+@media (max-width: 360px) {
+  html, body {
+    font-size: 13.5px;
   }
 
-  /* Hamburger button visible on tablet */
-  nav button[aria-label="Toggle menu"] {
-    display: flex !important;
+  .frl-section,
+  .section {
+    padding: 1.5rem 0.85rem !important;
+  }
+
+  h1 {
+    font-size: 1.6rem !important;
+    line-height: 1.2 !important;
+  }
+
+  h2 {
+    font-size: 1.25rem !important;
+    line-height: 1.25 !important;
+  }
+
+  .cta-btn,
+  .frl-cta-pill {
+    width: auto;
+    max-width: 100%;
+    justify-content: center;
+    padding: 0.55rem 0.9rem !important;
+    font-size: 14px !important;
+    line-height: 1.25 !important;
+  }
+
+  .frl-intro-pill-hero,
+  .frl-intro-pill-section {
+    font-size: 0.72rem;
+    padding: 0.38rem 0.85rem;
+  }
+
+  a[href^="mailto:"] {
+    word-break: break-word;
+  }
+}
+
+@media (max-height: 430px) and (orientation: landscape) {
+  .frl-section,
+  .section {
+    padding-top: 1.25rem !important;
+    padding-bottom: 1.25rem !important;
+  }
+
+  [style*="min-height: 461.333px"] {
+    min-height: auto !important;
+    padding-top: 2rem !important;
+    padding-bottom: 1.5rem !important;
+  }
+
+  .cta-btn,
+  .frl-cta-pill {
+    padding: 0.65rem 1rem !important;
+    font-size: 15px !important;
+    line-height: 1.2 !important;
   }
 }
 

@@ -182,6 +182,8 @@
   width: 100%;
   flex-direction: column;
   animation: slideDown 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  max-height: calc(100vh - 76px);
+  overflow-y: auto;
 }
 
 @keyframes slideDown {
@@ -208,6 +210,12 @@
   list-style: none;
   margin: 0;
   padding: 0;
+  align-items: center;
+}
+
+.mobile-menu li {
+  width: 100%;
+  text-align: center;
 }
 
 .mobile-menu-header {
@@ -236,6 +244,7 @@
   text-decoration: none;
   transition: color 0.3s ease;
   display: block;
+  width: 100%;
 }
 
 .mobile-menu a:hover {
@@ -245,18 +254,23 @@
 .mobile-menu .contact-btn {
   background: linear-gradient(96deg, #330299 9.6%, #FF0266 90.63%);
   color: #fff !important;
-  padding: 0.6rem 1.8rem;
+  padding: 0.7rem 1.8rem;
   border-radius: 22369600px;
   font-family: Arial;
   font-size: 18px;
   font-style: normal;
   font-weight: 700;
-  line-height: 28px;
+  line-height: 1.2;
   text-decoration: none;
   cursor: pointer;
   transition: all 0.3s ease;
   text-align: center;
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  min-width: 140px;
+  margin: 0.25rem auto 0;
 }
 
 .mobile-menu .contact-btn:hover {
@@ -272,6 +286,40 @@
 
 .navbar {
   position: relative;
+}
+
+@media (max-width: 1200px) {
+  .navbar {
+    padding: 0.9rem 2rem;
+  }
+
+  .navbar-menu {
+    gap: 1.6rem;
+  }
+
+  .navbar-menu a {
+    font-size: 15px;
+  }
+
+  .navbar-menu .contact-btn {
+    padding: 0.55rem 1.4rem;
+    font-size: 16px;
+    line-height: 1.2;
+  }
+}
+
+@media (max-width: 992px) {
+  .navbar {
+    padding: 0.85rem 1.25rem;
+  }
+
+  .navbar-menu {
+    gap: 1.1rem;
+  }
+
+  .navbar-logo img {
+    height: 44px;
+  }
 }
 
 /* Tablets and below (768px) */
@@ -343,5 +391,81 @@
 
   .mobile-menu-header {
     display: none;
+  }
+}
+
+@media (max-width: 360px) {
+  .navbar {
+    padding: 0.65rem 0.75rem;
+    min-height: 68px;
+  }
+
+  .navbar-container {
+    padding: 0 0.25rem;
+  }
+
+  .navbar-logo img {
+    height: 34px;
+  }
+
+  .hamburger-btn {
+    font-size: 1.2rem;
+    padding: 0.2rem;
+  }
+
+  .mobile-menu {
+    padding: 0.8rem 1rem;
+    max-height: calc(100vh - 68px);
+  }
+
+  .mobile-menu ul {
+    gap: 0.8rem;
+  }
+
+  .mobile-menu a {
+    font-size: 15px;
+    line-height: 22px;
+  }
+
+  .mobile-menu .contact-btn {
+    font-size: 16px;
+    min-width: 124px;
+    padding: 0.6rem 1.2rem;
+  }
+}
+
+@media (max-height: 430px) and (orientation: landscape) {
+  .navbar {
+    min-height: 60px;
+    padding: 0.45rem 0.85rem;
+  }
+
+  .navbar-logo img {
+    height: 32px;
+  }
+
+  .hamburger-btn {
+    font-size: 1.15rem;
+    padding: 0.15rem;
+  }
+
+  .mobile-menu {
+    padding: 0.65rem 0.9rem;
+    max-height: calc(100vh - 60px);
+  }
+
+  .mobile-menu ul {
+    gap: 0.55rem;
+  }
+
+  .mobile-menu a {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .mobile-menu .contact-btn {
+    font-size: 15px;
+    min-width: 116px;
+    padding: 0.5rem 1rem;
   }
 }
