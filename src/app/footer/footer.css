@@ -6,11 +6,11 @@ footer a {
 footer a[href^="/"]:hover,
 footer a[href^="mailto:"]:hover,
 footer a[href^="tel:"]:hover {
-  color: #fe0266 !important;
+  color: #ff0266 !important;
 }
 
 .contact-window {
-  border: 1px solid rgba(254, 2, 102, 0.3);
+  border: 1px solid rgba(134, 2, 132, 0.35);
   background: rgba(10, 22, 40, 0.95);
   border-radius: 10px;
   margin-bottom: 2rem;
@@ -39,7 +39,7 @@ footer a[href^="tel:"]:hover {
 }
 
 .contact-window__close {
-  color: #fe0266;
+  color: #ff0266;
   text-decoration: none;
   font-size: 0.9rem;
   font-weight: 600;
@@ -54,10 +54,10 @@ footer a[style*="width: 40px"] {
 
 footer a[style*="width: 44px"]:hover,
 footer a[style*="width: 40px"]:hover {
-  background-color: rgba(254, 2, 102, 0.3) !important;
-  border-color: rgba(254, 2, 102, 0.6) !important;
+  background-color: rgba(134, 2, 132, 0.28) !important;
+  border-color: rgba(255, 2, 102, 0.55) !important;
   transform: translateY(-4px);
-  box-shadow: 0 8px 20px rgba(254, 2, 102, 0.2);
+  box-shadow: 0 8px 20px rgba(134, 2, 132, 0.28);
 }
 
 /* Keyframe for slide in */

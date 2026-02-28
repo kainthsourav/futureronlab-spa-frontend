@@ -9,9 +9,11 @@
 
 :root {
   /* Colors - Figma Design */
-  --primary: #fe0266;
-  --primary-dark: #c70273;
-  --primary-light: #d946ef;
+  --site-bg-gradient: linear-gradient(180deg, #0A0A0F 0%, #0F0F1A 100%);
+  --primary: #ff0266;
+  --primary-dark: #860284;
+  --primary-light: #ff4b95;
+  --primary-gradient: linear-gradient(96deg, #860284 9.6%, #ff0266 50.12%, #ff0266 90.63%);
   --secondary: #0a1628;
   --secondary-light: #1a2332;
   --text-white: #ffffff;
@@ -19,10 +21,10 @@
   --text-gray: #6b7280;
   --bg-dark: #0a1628;
   --bg-darker: #051421;
-  --accent-cyan: #fe0266;
-  --accent-purple: #9a027f;
-  --accent-pink: #fe0266;
-  --accent-magenta: #d946ef;
+  --accent-cyan: #ff0266;
+  --accent-purple: #860284;
+  --accent-pink: #ff0266;
+  --accent-magenta: #ff4b95;
   --border: #1a2e42;
   
   /* Spacing */
@@ -59,7 +61,7 @@
 html, body {
   font-family: var(--font-family);
   color: var(--text-white);
-  background-color: #0a1628;
+  background: var(--site-bg-gradient);
   line-height: 1.6;
   height: 100%;
   display: flex;
@@ -69,12 +71,23 @@ html, body {
 body {
   margin: 0;
   padding: 0;
-  background: #0a1628;
+  background: var(--site-bg-gradient);
 }
 
 main {
   flex: 1;
-  background: #0a1628;
+  background: var(--site-bg-gradient);
+}
+
+section[style*="background: #0a1628"],
+section[style*="background:#0a1628"],
+section[style*="background: #1a2332"],
+section[style*="background:#1a2332"],
+section[style*="background: linear-gradient(135deg, #0a1628"],
+section[style*="background: linear-gradient(135deg, #051a2e"],
+footer[style*="background: #0a1628"],
+footer[style*="background:#0a1628"] {
+  background: var(--site-bg-gradient) !important;
 }
 
 /* ===== TYPOGRAPHY ===== */
@@ -169,14 +182,18 @@ a:hover {
 .cta-btn {
   display: inline-block;
   padding: 1rem 3rem;
-  background: #fe0266;
+  background: linear-gradient(96deg, #330299 9.6%, #FF0266 90.63%);
   color: white !important;
-  text-decoration: none;
-  border-radius: 50px;
+  text-align: center;
+  font-family: Arial;
+  font-size: 18px;
+  font-style: normal;
   font-weight: 700;
-  font-size: 1.1rem;
+  line-height: 28px;
+  text-decoration: none;
+  border-radius: 22369600px;
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  box-shadow: 0 8px 20px rgba(254, 2, 102, 0.3);
+  box-shadow: 0 8px 20px rgba(51, 2, 153, 0.35);
   position: relative;
   overflow: hidden;
   border: none;
@@ -196,10 +213,10 @@ a:hover {
 }
 
 .cta-btn:hover {
-  background: #ff1a7a;
+  background: linear-gradient(96deg, #4a03b3 9.6%, #ff1a7a 90.63%);
   color: white !important;
   transform: translateY(-3px);
-  box-shadow: 0 12px 35px rgba(254, 2, 102, 0.5), 0 0 25px rgba(254, 2, 102, 0.3);
+  box-shadow: 0 12px 35px rgba(51, 2, 153, 0.45), 0 0 25px rgba(255, 2, 102, 0.28);
 }
 
 .cta-btn:hover::before {
@@ -208,7 +225,7 @@ a:hover {
 
 .cta-btn:active {
   transform: translateY(-1px);
-  box-shadow: 0 6px 15px rgba(254, 2, 102, 0.4);
+  box-shadow: 0 6px 15px rgba(51, 2, 153, 0.4);
 }
 
 /* ===== NAVBAR ===== */
@@ -340,6 +357,10 @@ nav {
   color: var(--text-light);
   font-size: var(--font-size-base);
   line-height: 1.6;
+}
+
+.service-card p {
+  color: #D1D5DC !important;
 }
 
 /* ===== SECTIONS ===== */
@@ -515,10 +536,10 @@ footer {
 
 @keyframes glowPulse {
   0%, 100% {
-    box-shadow: 0 0 20px rgba(254, 2, 102, 0.4);
+    box-shadow: 0 0 20px rgba(134, 2, 132, 0.4);
   }
   50% {
-    box-shadow: 0 0 30px rgba(254, 2, 102, 0.6);
+    box-shadow: 0 0 30px rgba(255, 2, 102, 0.55);
   }
 }
 
@@ -550,21 +571,33 @@ footer {
 
 /* Button Animations */
 a[style*="background: #fe0266"],
-button[style*="background: #fe0266"] {
+button[style*="background: #fe0266"],
+a[style*="background: #ff0266"],
+button[style*="background: #ff0266"] {
   position: relative;
   overflow: hidden;
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background: var(--primary-gradient) !important;
 }
 
 a[style*="background: #fe0266"]:hover,
-button[style*="background: #fe0266"]:hover {
+button[style*="background: #fe0266"]:hover,
+a[style*="background: #ff0266"]:hover,
+button[style*="background: #ff0266"]:hover {
   transform: translateY(-2px);
-  box-shadow: 0 15px 40px rgba(254, 2, 102, 0.35) !important;
+  background: linear-gradient(96deg, #9c0399 9.6%, #ff1a7a 90.63%) !important;
+  box-shadow: 0 15px 40px rgba(134, 2, 132, 0.35) !important;
 }
 
 a[style*="background: #fe0266"]:active,
-button[style*="background: #fe0266"]:active {
+button[style*="background: #fe0266"]:active,
+a[style*="background: #ff0266"]:active,
+button[style*="background: #ff0266"]:active {
   transform: translateY(0);
+}
+
+[style*="color: #fe0266"] {
+  color: #ff0266 !important;
 }
 
 /* Form Input Enhancement */
@@ -618,7 +651,7 @@ a:not([style*="display: inline-flex"]):not([style*="background"])::after {
   left: 0;
   width: 0;
   height: 2px;
-  background: #fe0266;
+  background: #ff0266;
   transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
@@ -628,11 +661,22 @@ a:not([style*="display: inline-flex"]):not([style*="background"]):hover::after {
 
 /* Icon Animations */
 i.bi {
+  color: #fff !important;
   transition: transform 0.3s ease;
 }
 
 a:hover i.bi {
   transform: translateX(3px);
+}
+
+/* Global Icon Container Theme */
+[style*="display: flex"][style*="align-items: center"][style*="justify-content: center"][style*="background: #fe0266"],
+[style*="display: flex"][style*="align-items: center"][style*="justify-content: center"][style*="background:#fe0266"],
+[style*="display: flex"][style*="align-items: center"][style*="justify-content: center"][style*="background: linear-gradient(135deg, #fe0266"],
+[style*="display: flex"][style*="align-items: center"][style*="justify-content: center"][style*="background: linear-gradient(135deg,#fe0266"],
+[style*="display: flex"][style*="align-items: center"][style*="justify-content: center"][style*="background: linear-gradient(135deg, #330299"],
+[style*="display: flex"][style*="align-items: center"][style*="justify-content: center"][style*="background: linear-gradient(96deg, #330299"] {
+  background: linear-gradient(45deg, #330299 0%, #FF0266 100%) !important;
 }
 
 /* Badge Pulse Animation */
@@ -665,7 +709,7 @@ nav a {
 }
 
 nav a:hover {
-  color: #fe0266;
+  color: #ff0266;
 }
 
 /* Tag/Pill Animation */
@@ -686,7 +730,7 @@ button:focus,
 input:focus,
 textarea:focus,
 select:focus {
-  outline: 2px solid #fe0266;
+  outline: 2px solid #ff0266;
   outline-offset: 2px;
 }
 
@@ -695,7 +739,7 @@ a[href="#main"] {
   position: absolute;
   top: -40px;
   left: 0;
-  background: #fe0266;
+  background: var(--primary-gradient);
   color: white;
   padding: 8px 16px;
   z-index: 100;
