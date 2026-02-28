@@ -1,6 +1,6 @@
 .contact-header {
   background: var(--site-bg-gradient);
-  padding-top: clamp(3rem, 8vw, 5rem);
+  padding-top: var(--page-extra-top);
 }
 
 .contact-title {
@@ -16,7 +16,7 @@
 
 .contact-section {
   background: var(--site-bg-gradient);
-  padding-bottom: clamp(3rem, 8vw, 5rem);
+  padding-bottom: var(--page-extra-bottom);
 }
 
 .contact-grid {

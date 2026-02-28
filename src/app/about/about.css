@@ -1,6 +1,6 @@
 .about-hero-section {
   background: var(--site-bg-gradient);
-  padding-top: clamp(2.25rem, 6vw, 3.5rem);
+  padding-top: var(--page-extra-top);
 }
 
 .about-hero-grid {
@@ -75,7 +75,7 @@
 
 .about-values-section {
   background: var(--site-bg-gradient);
-  padding-bottom: clamp(3rem, 8vw, 5rem);
+  padding-bottom: var(--page-extra-bottom);
 }
 
 .about-values-title {

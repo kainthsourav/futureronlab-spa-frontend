@@ -22,4 +22,23 @@ describe('Navbar', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('should close menu when clicking outside navbar', () => {
+    component.isMenuOpen = true;
+    fixture.detectChanges();
+
+    document.dispatchEvent(new MouseEvent('click', { bubbles: true }));
+
+    expect(component.isMenuOpen).toBe(false);
+  });
+
+  it('should keep menu open when clicking inside navbar', () => {
+    component.isMenuOpen = true;
+    fixture.detectChanges();
+
+    const navElement = fixture.nativeElement.querySelector('.navbar') as HTMLElement;
+    navElement.dispatchEvent(new MouseEvent('click', { bubbles: true }));
+
+    expect(component.isMenuOpen).toBe(true);
+  });
 });

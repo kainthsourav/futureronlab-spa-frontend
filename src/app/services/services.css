@@ -1,6 +1,6 @@
 .services-header {
 	background: var(--site-bg-gradient);
-	padding-top: clamp(3rem, 8vw, 5rem);
+	padding-top: var(--page-extra-top);
 }
 
 .services-title {
@@ -16,7 +16,7 @@
 
 .services-grid-section {
 	background: var(--site-bg-gradient);
-	padding-bottom: clamp(3rem, 8vw, 4.5rem);
+	padding-bottom: var(--page-extra-bottom);
 }
 
 @media (max-width: 768px) {

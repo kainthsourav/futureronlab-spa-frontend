@@ -1,4 +1,4 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { Component, ChangeDetectionStrategy, ElementRef, HostListener, inject } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
 import { CommonModule } from '@angular/common';
 
@@ -11,6 +11,7 @@ import { CommonModule } from '@angular/common';
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class Navbar {
+  private readonly elementRef = inject(ElementRef<HTMLElement>);
   isMenuOpen = false;
 
   toggleMenu() {
@@ -19,5 +20,17 @@ export class Navbar {
 
   closeMenu() {
     this.isMenuOpen = false;
+  }
+
+  @HostListener('document:click', ['$event'])
+  onDocumentClick(event: MouseEvent) {
+    if (!this.isMenuOpen) {
+      return;
+    }
+
+    const clickedTarget = event.target as Node | null;
+    if (clickedTarget && !this.elementRef.nativeElement.contains(clickedTarget)) {
+      this.closeMenu();
+    }
   }
 }

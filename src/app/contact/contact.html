@@ -13,22 +13,22 @@
       <!-- Contact Form -->
       <div class="contact-form-card">
         <h2 class="contact-form-title">Send us a Message</h2>
-        <form [formGroup]="contactForm" (ngSubmit)="onSubmit()" autocomplete="off">
+        <form [formGroup]="contactForm" (ngSubmit)="onSubmit()" autocomplete="off" autocapitalize="off" spellcheck="false">
           <!-- Honeypot field - hidden from users, catches bots -->
           <div class="contact-honeypot" aria-hidden="true">
             <label for="website">Website</label>
-            <input type="text" id="website" name="website" formControlName="website" tabindex="-1" autocomplete="off">
+            <input type="text" id="website" name="website" formControlName="website" tabindex="-1" autocomplete="off" autocapitalize="off" spellcheck="false">
           </div>
           <div class="contact-field">
             <label for="fullName" class="contact-label">Full Name</label>
-            <input id="fullName" type="text" name="name" formControlName="name" placeholder="Your name" aria-label="Full Name" autocomplete="off" required class="contact-control">
+            <input id="fullName" type="text" name="name" formControlName="name" placeholder="Your name" aria-label="Full Name" autocomplete="off" autocapitalize="off" spellcheck="false" required class="contact-control">
             @if (shouldShowError('name')) {
               <p class="contact-error">Name is required.</p>
             }
           </div>
           <div class="contact-field">
             <label for="emailAddress" class="contact-label">Email Address</label>
-            <input id="emailAddress" type="email" name="email" formControlName="email" placeholder="your.email@company.com" aria-label="Email Address" autocomplete="off" required class="contact-control">
+            <input id="emailAddress" type="email" name="email" formControlName="email" placeholder="your.email@company.com" aria-label="Email Address" autocomplete="off" autocapitalize="off" spellcheck="false" required class="contact-control">
             @if (shouldShowError('email') && contactForm.controls.email.hasError('required')) {
               <p class="contact-error">Email is required.</p>
             }
@@ -38,7 +38,7 @@
           </div>
           <div class="contact-field">
             <label for="subject" class="contact-label">Subject</label>
-            <select id="subject" name="subject" formControlName="subject" aria-label="Subject" required class="contact-control contact-select">
+            <select id="subject" name="subject" formControlName="subject" aria-label="Subject" autocomplete="off" required class="contact-control contact-select">
               <option value="">Select a subject</option>
               <option value="Web Development">Web Development</option>
               <option value="Mobile Apps">Mobile Apps</option>
@@ -51,7 +51,7 @@
           </div>
           <div class="contact-field contact-field-message">
             <label for="message" class="contact-label">Message</label>
-            <textarea id="message" name="message" formControlName="message" placeholder="Tell us about your project..." aria-label="Message" autocomplete="off" required class="contact-control contact-textarea"></textarea>
+            <textarea id="message" name="message" formControlName="message" placeholder="Tell us about your project..." aria-label="Message" autocomplete="off" autocapitalize="off" spellcheck="false" required class="contact-control contact-textarea"></textarea>
             @if (shouldShowError('message')) {
               <p class="contact-error">Message is required.</p>
             }
